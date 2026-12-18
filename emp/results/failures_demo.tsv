@@ -4,5 +4,6 @@ gusto	TRUE	M01	fallback	1	0.1
 ist	FALSE	M01	fallback	407	0.9044444444444445
 ist	TRUE	M01	fallback	5	0.5
 rotterdam_gbsg	FALSE	M15	error: baseline refit did not converge	1	0.02
+trialbench	FALSE	M01	fallback	31	0.20666666666666667
 uci_heart	FALSE	M01	fallback	3	0.15
 uci_heart	TRUE	M01	fallback	1	0.1
