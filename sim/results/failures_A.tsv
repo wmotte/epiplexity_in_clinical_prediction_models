@@ -1,0 +1,14 @@
+scenario_id	method	status	n	rate
+2	M06	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+2	M09	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+2	M10	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+2	M11	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+3	M01	fallback	1	0.002
+3	M06	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+3	M09	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+3	M10	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+3	M11	error: one multinomial or binomial class has 1 or 0 observations; not allowed	1	0.002
+60	M15	error: baseline refit did not converge	10	0.04
+60	M16	error: baseline refit did not converge	10	0.04
+62	M15	error: baseline refit did not converge	10	0.04
+62	M16	error: baseline refit did not converge	10	0.04

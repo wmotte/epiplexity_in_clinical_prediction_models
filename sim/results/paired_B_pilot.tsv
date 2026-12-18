@@ -1,0 +1,41 @@
+scenario_id	imputation	measure	comparator	n_pairs	diff_mean	mcse	verdict	group	n	p	signal	family	mechanism	q	label
+5	none	abs_dev	B00	36	0.013094058462582001	0.022500651803019262	no difference	core	250	1000	sparse	binary	none	0	Oracle blocks + E1 ridge
+5	none	abs_dev	B01	36	-0.13982487503072016	0.043692494524824294	E5 better	core	250	1000	sparse	binary	none	0	Lasso CV
+5	none	abs_dev	B02	36	-0.09861910525380484	0.0477896857521166	E5 better	core	250	1000	sparse	binary	none	0	Ridge CV
+5	none	abs_dev	B03	36	-0.17515044995082268	0.045130212564773814	E5 better	core	250	1000	sparse	binary	none	0	Elastic net CV
+5	none	abs_dev	B04	27	-0.4167715124187359	0.1252656747965745	E5 better	core	250	1000	sparse	binary	none	0	Group lasso CV
+5	none	abs_dev	B05	36	-0.0037111391486356277	0.020654931958481677	no difference	core	250	1000	sparse	binary	none	0	PCA + ML (CV k)
+5	none	abs_dev	B06	36	-0.03183208484799834	0.029441625554248934	no difference	core	250	1000	sparse	binary	none	0	E1 ridge, all
+5	none	abs_dev	B08	36	-0.009192729072083093	0.00963286545756561	no difference	core	250	1000	sparse	binary	none	0	Univariate blocks + E1 ridge
+5	none	abs_dev	B09	36	-2.448976556818893	0.8501289684315801	E5 better	core	250	1000	sparse	binary	none	0	Random blocks + E1 ridge
+5	none	abs_dev	B10	36	-0.710870670624218	0.17334719498215911	E5 better	core	250	1000	sparse	binary	none	0	Variance blocks + E1 ridge
+5	none	excess	B00	50	0.044583399394549084	0.005474382009924384	E5 worse	core	250	1000	sparse	binary	none	0	Oracle blocks + E1 ridge
+5	none	excess	B01	50	0.010203973883096492	0.005075937780353733	E5 worse	core	250	1000	sparse	binary	none	0	Lasso CV
+5	none	excess	B02	50	0.019097448132074046	0.004930418095847141	E5 worse	core	250	1000	sparse	binary	none	0	Ridge CV
+5	none	excess	B03	50	0.014279783661517298	0.005090188999704821	E5 worse	core	250	1000	sparse	binary	none	0	Elastic net CV
+5	none	excess	B04	50	-0.0485173189810392	0.005375618059185949	E5 better	core	250	1000	sparse	binary	none	0	Group lasso CV
+5	none	excess	B05	50	0.02671862731780313	0.005479772141211571	E5 worse	core	250	1000	sparse	binary	none	0	PCA + ML (CV k)
+5	none	excess	B06	50	0.018159293454777323	0.005225464712287372	E5 worse	core	250	1000	sparse	binary	none	0	E1 ridge, all
+5	none	excess	B08	50	3.1066542166287904e-6	3.578579599114867e-4	no difference	core	250	1000	sparse	binary	none	0	Univariate blocks + E1 ridge
+5	none	excess	B09	50	-0.05108706263772935	0.005647740417295561	E5 better	core	250	1000	sparse	binary	none	0	Random blocks + E1 ridge
+5	none	excess	B10	50	-0.044955106886437876	0.004370014267287361	E5 better	core	250	1000	sparse	binary	none	0	Variance blocks + E1 ridge
+6	none	abs_dev	B00	49	0.013417409691267859	0.010919073468468607	no difference	core	250	1000	distributed	binary	none	0	Oracle blocks + E1 ridge
+6	none	abs_dev	B01	49	-0.10473090433041746	0.03360979984798861	E5 better	core	250	1000	distributed	binary	none	0	Lasso CV
+6	none	abs_dev	B02	49	-0.05156540976941689	0.02559706358114424	E5 better	core	250	1000	distributed	binary	none	0	Ridge CV
+6	none	abs_dev	B03	49	-0.16288430530010004	0.03773950571092516	E5 better	core	250	1000	distributed	binary	none	0	Elastic net CV
+6	none	abs_dev	B04	40	-0.751367998335491	0.35595780385195863	E5 better	core	250	1000	distributed	binary	none	0	Group lasso CV
+6	none	abs_dev	B05	49	-0.04611169461739729	0.020233462907374728	E5 better	core	250	1000	distributed	binary	none	0	PCA + ML (CV k)
+6	none	abs_dev	B06	49	-0.02023950743588324	0.01722928711604541	no difference	core	250	1000	distributed	binary	none	0	E1 ridge, all
+6	none	abs_dev	B08	49	0.004769489838481746	0.008814104597421095	no difference	core	250	1000	distributed	binary	none	0	Univariate blocks + E1 ridge
+6	none	abs_dev	B09	49	-1.3532710050407277	0.2426018254452002	E5 better	core	250	1000	distributed	binary	none	0	Random blocks + E1 ridge
+6	none	abs_dev	B10	49	-0.34337307668660777	0.06360044189923539	E5 better	core	250	1000	distributed	binary	none	0	Variance blocks + E1 ridge
+6	none	excess	B00	50	0.018026451558279723	0.0038893875941758303	E5 worse	core	250	1000	distributed	binary	none	0	Oracle blocks + E1 ridge
+6	none	excess	B01	50	-0.015393912299433614	0.003766822725322914	E5 better	core	250	1000	distributed	binary	none	0	Lasso CV
+6	none	excess	B02	50	-0.0018831072928108693	0.0037282525112579054	no difference	core	250	1000	distributed	binary	none	0	Ridge CV
+6	none	excess	B03	50	-0.011517852600811812	0.003775811413256833	E5 better	core	250	1000	distributed	binary	none	0	Elastic net CV
+6	none	excess	B04	50	-0.08830946759370112	0.004346665823158525	E5 better	core	250	1000	distributed	binary	none	0	Group lasso CV
+6	none	excess	B05	50	-0.002470033399567851	0.004077138529171079	no difference	core	250	1000	distributed	binary	none	0	PCA + ML (CV k)
+6	none	excess	B06	50	-0.006353542274867666	0.004062501435591396	no difference	core	250	1000	distributed	binary	none	0	E1 ridge, all
+6	none	excess	B08	50	-4.4983477164035304e-4	0.0012966869238276852	no difference	core	250	1000	distributed	binary	none	0	Univariate blocks + E1 ridge
+6	none	excess	B09	50	-0.08711563048694373	0.0046282274810475355	E5 better	core	250	1000	distributed	binary	none	0	Random blocks + E1 ridge
+6	none	excess	B10	50	-0.07482305194864207	0.0024004768550957177	E5 better	core	250	1000	distributed	binary	none	0	Variance blocks + E1 ridge

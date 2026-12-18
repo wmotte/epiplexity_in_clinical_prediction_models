@@ -1,0 +1,373 @@
+dataset	epv	validation	comparator	n_units	n_pairs	diff_median	mcse	verdict	analysis	label
+gusto	5	external	M01	14	1400	-0.05939531985031564	0.007492526654525228	E1 better	post hoc	ML
+gusto	5	external	M02	14	1400	-0.024778813925961762	0.007085246319376405	E1 better	post hoc	Firth
+gusto	5	external	M04	14	1400	-6.815556582599504e-4	0.002923627596563213	no difference	post hoc	Heuristic
+gusto	5	external	M05	14	1400	0.010528679642764919	0.0021079726928846824	E1 worse	post hoc	Bootstrap
+gusto	5	external	M06	14	1400	-0.009073535667790891	0.0024622520484383313	E1 better	post hoc	Ridge CV
+gusto	5	external	M07	14	1400	-0.004346699633147718	0.002980886930661241	no difference	post hoc	Ridge AIC
+gusto	5	external	M08	14	1400	0.004143898713269843	0.0014918914028757596	E1 worse	post hoc	Ridge evidence (E3)
+gusto	5	external	M09	14	1399	0.0049268425921345955	0.0034681724134850273	no difference	post hoc	Lasso CV min
+gusto	5	external	M10	14	982	-0.8600191472540991	0.029392515702224654	E1 better	post hoc	Lasso CV 1se
+gusto	5	external	M11	14	1400	0.007050043406244888	0.002514407322255604	E1 worse	post hoc	Elastic net CV
+gusto	5	external	M13	14	1398	0.013363739596973989	0.0038123828594588544	E1 worse	post hoc	E1 lasso
+gusto	5	external	M15	14	1373	-0.18008159203003002	0.011358969458533942	E1 better	post hoc	E2 corrected
+gusto	5	internal	M01	14	1400	-0.11190262720858583	0.0047605270366675575	E1 better	post hoc	ML
+gusto	5	internal	M02	14	1400	-0.07581374431402522	0.005042475357371884	E1 better	post hoc	Firth
+gusto	5	internal	M04	14	1400	-0.013546157835866868	0.0027611027207879355	E1 better	post hoc	Heuristic
+gusto	5	internal	M05	14	1400	0.003868444141734345	0.0020797796896640315	no difference	post hoc	Bootstrap
+gusto	5	internal	M06	14	1400	-0.005100657495186439	0.0022488464439647643	E1 better	post hoc	Ridge CV
+gusto	5	internal	M07	14	1400	-2.9738116731030977e-16	0.002063781081580485	no difference	post hoc	Ridge AIC
+gusto	5	internal	M08	14	1400	0.0018447446731441168	0.0014279357453936587	no difference	post hoc	Ridge evidence (E3)
+gusto	5	internal	M09	14	1399	-0.006639303106396682	0.0032357444401135654	E1 better	post hoc	Lasso CV min
+gusto	5	internal	M10	14	982	-0.8469077143993069	0.028803570140353896	E1 better	post hoc	Lasso CV 1se
+gusto	5	internal	M11	14	1400	0.0014429899261295758	0.0023150230942847543	no difference	post hoc	Elastic net CV
+gusto	5	internal	M13	14	1398	-0.006339722150690488	0.004223823388429938	no difference	post hoc	E1 lasso
+gusto	5	internal	M15	14	1373	-0.16722243220191563	0.011714266995167161	E1 better	post hoc	E2 corrected
+gusto	10	external	M01	14	1400	0.0019423280585503622	0.004677104382569977	no difference	post hoc	ML
+gusto	10	external	M02	14	1400	0.009217770029094428	0.004425339402537902	E1 worse	post hoc	Firth
+gusto	10	external	M04	14	1400	0.005333820657774768	0.0012850517164222064	E1 worse	post hoc	Heuristic
+gusto	10	external	M05	14	1400	0.00924870644368207	0.0012111517379870887	E1 worse	post hoc	Bootstrap
+gusto	10	external	M06	14	1400	-0.0021624822970439384	0.0012362878363636604	no difference	post hoc	Ridge CV
+gusto	10	external	M07	14	1400	0.004268090486773822	0.001499005137306188	E1 worse	post hoc	Ridge AIC
+gusto	10	external	M08	14	1400	0.0038063115917173645	9.036120455987797e-4	E1 worse	post hoc	Ridge evidence (E3)
+gusto	10	external	M09	14	1400	0.010448813734219603	0.0024757348084406177	E1 worse	post hoc	Lasso CV min
+gusto	10	external	M10	14	1359	-0.7550930888543748	0.018523834360432662	E1 better	post hoc	Lasso CV 1se
+gusto	10	external	M11	14	1400	0.009295599057265258	0.0016765592208232267	E1 worse	post hoc	Elastic net CV
+gusto	10	external	M13	14	1400	0.011401563804259336	0.0015141253928350688	E1 worse	post hoc	E1 lasso
+gusto	10	external	M15	14	1400	-0.0058917148125930685	0.0013470242458142238	E1 better	post hoc	E2 corrected
+gusto	10	internal	M01	14	1400	-0.053467516649043104	0.005191967398472085	E1 better	post hoc	ML
+gusto	10	internal	M02	14	1400	-0.036795482848173626	0.005083633472164757	E1 better	post hoc	Firth
+gusto	10	internal	M04	14	1400	-0.0027910956965014728	0.0015311138005681118	no difference	post hoc	Heuristic
+gusto	10	internal	M05	14	1400	0.002583728821511378	0.0014196475433765937	no difference	post hoc	Bootstrap
+gusto	10	internal	M06	14	1400	-0.003471382124545559	0.0010789326124341842	E1 better	post hoc	Ridge CV
+gusto	10	internal	M07	14	1400	-0.0010804865398494027	0.001021105711103647	no difference	post hoc	Ridge AIC
+gusto	10	internal	M08	14	1400	9.782906356390578e-4	7.790788352618198e-4	no difference	post hoc	Ridge evidence (E3)
+gusto	10	internal	M09	14	1400	-0.001923159645001944	0.002578211954629783	no difference	post hoc	Lasso CV min
+gusto	10	internal	M10	14	1359	-0.7550283546515366	0.018832196511338207	E1 better	post hoc	Lasso CV 1se
+gusto	10	internal	M11	14	1400	0.0019030575233624824	0.0016613506032333893	no difference	post hoc	Elastic net CV
+gusto	10	internal	M13	14	1400	0.002253505342035135	0.0028057200353426895	no difference	post hoc	E1 lasso
+gusto	10	internal	M15	14	1400	-0.008756711100033438	0.001297451124910204	E1 better	post hoc	E2 corrected
+gusto	20	external	M01	14	1400	0.0104525667339254	0.002514531032849477	E1 worse	post hoc	ML
+gusto	20	external	M02	14	1400	0.01122189017413074	0.0021464707745892622	E1 worse	post hoc	Firth
+gusto	20	external	M04	14	1400	0.0027702348584910472	5.556834692457557e-4	E1 worse	post hoc	Heuristic
+gusto	20	external	M05	14	1400	0.003716538683601654	5.412491466016419e-4	E1 worse	post hoc	Bootstrap
+gusto	20	external	M06	14	1400	-0.0028252190205353923	4.921916122718574e-4	E1 better	post hoc	Ridge CV
+gusto	20	external	M07	14	1400	0.0029638192197620093	8.588242834850458e-4	E1 worse	post hoc	Ridge AIC
+gusto	20	external	M08	14	1400	0.0011324789201549446	3.8210968395213185e-4	E1 worse	post hoc	Ridge evidence (E3)
+gusto	20	external	M09	14	1400	0.008068517677821196	0.0013714144512153308	E1 worse	post hoc	Lasso CV min
+gusto	20	external	M10	14	1400	-0.5566880569006905	0.008846820182950585	E1 better	post hoc	Lasso CV 1se
+gusto	20	external	M11	14	1400	0.005461988521763	9.000763825899304e-4	E1 worse	post hoc	Elastic net CV
+gusto	20	external	M13	14	1400	0.005750096665631994	6.79294014240512e-4	E1 worse	post hoc	E1 lasso
+gusto	20	external	M15	14	1400	6.187815443117828e-4	5.058417295589673e-4	no difference	post hoc	E2 corrected
+gusto	20	internal	M01	14	1400	-0.027471167842142364	0.003644977172815201	E1 better	post hoc	ML
+gusto	20	internal	M02	14	1400	-0.019558226373961426	0.0035843802991879885	E1 better	post hoc	Firth
+gusto	20	internal	M04	14	1400	-4.37329104625592e-4	0.0010115757579787132	no difference	post hoc	Heuristic
+gusto	20	internal	M05	14	1400	6.270132503421772e-4	8.305538740334872e-4	no difference	post hoc	Bootstrap
+gusto	20	internal	M06	14	1400	-5.823134820007221e-4	0.001009015448452146	no difference	post hoc	Ridge CV
+gusto	20	internal	M07	14	1400	-6.072635103380741e-4	8.663224583615481e-4	no difference	post hoc	Ridge AIC
+gusto	20	internal	M08	14	1400	9.017406676121798e-5	5.670659340441677e-4	no difference	post hoc	Ridge evidence (E3)
+gusto	20	internal	M09	14	1400	-0.004656725270697659	0.0023186316314947153	E1 better	post hoc	Lasso CV min
+gusto	20	internal	M10	14	1400	-0.5514780559005825	0.008360936212713697	E1 better	post hoc	Lasso CV 1se
+gusto	20	internal	M11	14	1400	-0.0011085975209095982	0.0014678053396932633	no difference	post hoc	Elastic net CV
+gusto	20	internal	M13	14	1400	8.217211137348011e-4	0.001575848770726635	no difference	post hoc	E1 lasso
+gusto	20	internal	M15	14	1400	-0.0031007983013656864	5.69461452731364e-4	E1 better	post hoc	E2 corrected
+ist	5	external	M01	15	1500	-0.19890415613547888	0.005864656175084451	E1 better	post hoc	ML
+ist	5	external	M02	15	1500	-0.10131268375574033	0.004407500705108555	E1 better	post hoc	Firth
+ist	5	external	M04	15	1500	-0.0631749578535434	0.004741804000009548	E1 better	post hoc	Heuristic
+ist	5	external	M05	15	1500	-0.010462145678821502	0.003180769894706544	E1 better	post hoc	Bootstrap
+ist	5	external	M06	15	1500	-0.019224056792322853	0.003002852506153809	E1 better	post hoc	Ridge CV
+ist	5	external	M07	15	1500	-0.012732342435461551	0.0036723018531335965	E1 better	post hoc	Ridge AIC
+ist	5	external	M08	15	1500	-0.001680295242350408	0.0018347707863459817	no difference	post hoc	Ridge evidence (E3)
+ist	5	external	M09	15	1500	-0.01788541397950408	0.003115007736474216	E1 better	post hoc	Lasso CV min
+ist	5	external	M10	15	1500	-0.6062938793050656	0.013515810200621845	E1 better	post hoc	Lasso CV 1se
+ist	5	external	M11	15	1500	-0.020891298016520808	0.0031424376436476587	E1 better	post hoc	Elastic net CV
+ist	5	external	M13	15	1500	-0.005039524911280544	0.002334750824691	E1 better	post hoc	E1 lasso
+ist	5	external	M15	15	1475	-0.19760425961372988	0.012414557661976315	E1 better	post hoc	E2 corrected
+ist	5	internal	M01	15	1500	-0.2634016091316182	0.0039065943240902835	E1 better	post hoc	ML
+ist	5	internal	M02	15	1500	-0.15243827957154646	0.0038287287671178536	E1 better	post hoc	Firth
+ist	5	internal	M04	15	1500	-0.10934734098052937	0.004475453136038213	E1 better	post hoc	Heuristic
+ist	5	internal	M05	15	1500	-0.01962593385048354	0.00292970761086369	E1 better	post hoc	Bootstrap
+ist	5	internal	M06	15	1500	-0.0332510531524743	0.0031545519381018477	E1 better	post hoc	Ridge CV
+ist	5	internal	M07	15	1500	-0.011190120311737939	0.0040558399135313785	E1 better	post hoc	Ridge AIC
+ist	5	internal	M08	15	1500	-0.007987814241461229	0.001707036816781322	E1 better	post hoc	Ridge evidence (E3)
+ist	5	internal	M09	15	1500	-0.02488922823861478	0.002550927288876377	E1 better	post hoc	Lasso CV min
+ist	5	internal	M10	15	1500	-0.6446483973118334	0.01311414871501675	E1 better	post hoc	Lasso CV 1se
+ist	5	internal	M11	15	1500	-0.024549742165327303	0.0029562842950710357	E1 better	post hoc	Elastic net CV
+ist	5	internal	M13	15	1500	-0.011405207288692853	0.0026491351516996107	E1 better	post hoc	E1 lasso
+ist	5	internal	M15	15	1475	-0.2224537617025295	0.014036761882166444	E1 better	post hoc	E2 corrected
+ist	10	external	M01	15	1500	-0.10148200366672722	0.003122166520796177	E1 better	post hoc	ML
+ist	10	external	M02	15	1500	-0.04462351834782132	0.0035074609206149705	E1 better	post hoc	Firth
+ist	10	external	M04	15	1500	-0.03002853303262761	0.002824893823476389	E1 better	post hoc	Heuristic
+ist	10	external	M05	15	1500	-0.014747583490990661	0.0018468295514674452	E1 better	post hoc	Bootstrap
+ist	10	external	M06	15	1500	-0.011921913368483911	0.0020595200244589934	E1 better	post hoc	Ridge CV
+ist	10	external	M07	15	1500	-0.0070747264340659255	0.0018657923720577009	E1 better	post hoc	Ridge AIC
+ist	10	external	M08	15	1500	-0.002998498088261215	9.77751816275373e-4	E1 better	post hoc	Ridge evidence (E3)
+ist	10	external	M09	15	1500	-0.009583467478466752	0.001754007693592845	E1 better	post hoc	Lasso CV min
+ist	10	external	M10	15	1500	-0.3951236211171204	0.007965793283591477	E1 better	post hoc	Lasso CV 1se
+ist	10	external	M11	15	1500	-0.013574378768450603	0.0021218724291178766	E1 better	post hoc	Elastic net CV
+ist	10	external	M13	15	1500	-0.0037187235705765176	0.001342384191868207	E1 better	post hoc	E1 lasso
+ist	10	external	M15	15	1500	-0.019967586117166827	0.0020174290939181634	E1 better	post hoc	E2 corrected
+ist	10	internal	M01	15	1500	-0.17086574244247885	0.002659854405009571	E1 better	post hoc	ML
+ist	10	internal	M02	15	1500	-0.08942361492533962	0.0027111064924012275	E1 better	post hoc	Firth
+ist	10	internal	M04	15	1500	-0.06973936777951205	0.0034531130644187362	E1 better	post hoc	Heuristic
+ist	10	internal	M05	15	1500	-0.021229007635267385	0.0022534065032927845	E1 better	post hoc	Bootstrap
+ist	10	internal	M06	15	1500	-0.020798725619185308	0.0021547252713430146	E1 better	post hoc	Ridge CV
+ist	10	internal	M07	15	1500	-0.0055425800445898545	0.0025656085488634938	E1 better	post hoc	Ridge AIC
+ist	10	internal	M08	15	1500	-0.008760697495492183	7.403544661449587e-4	E1 better	post hoc	Ridge evidence (E3)
+ist	10	internal	M09	15	1500	-0.01595919871878284	0.0016627434780335122	E1 better	post hoc	Lasso CV min
+ist	10	internal	M10	15	1500	-0.44818563886663193	0.005879291832040319	E1 better	post hoc	Lasso CV 1se
+ist	10	internal	M11	15	1500	-0.02066644630949991	0.0017447005240723466	E1 better	post hoc	Elastic net CV
+ist	10	internal	M13	15	1500	-0.010536696475132027	0.0016694794843522141	E1 better	post hoc	E1 lasso
+ist	10	internal	M15	15	1500	-0.02837315876745047	0.002259732844243451	E1 better	post hoc	E2 corrected
+ist	20	external	M01	15	1500	-0.046194287760998515	0.0029695039885030148	E1 better	post hoc	ML
+ist	20	external	M02	15	1500	-0.01165559147664139	0.0021150262611864343	E1 better	post hoc	Firth
+ist	20	external	M04	15	1500	-0.01850017695206897	0.0018291215177949523	E1 better	post hoc	Heuristic
+ist	20	external	M05	15	1500	-0.014134075132713983	0.0014172767811136894	E1 better	post hoc	Bootstrap
+ist	20	external	M06	15	1500	-8.201895274567758e-4	0.0012211736438959937	no difference	post hoc	Ridge CV
+ist	20	external	M07	15	1500	-0.0048996315136446665	8.986694709531625e-4	E1 better	post hoc	Ridge AIC
+ist	20	external	M08	15	1500	-0.0017823035301456458	4.0950507930672655e-4	E1 better	post hoc	Ridge evidence (E3)
+ist	20	external	M09	15	1500	-0.004475032369042756	0.0013409917027755432	E1 better	post hoc	Lasso CV min
+ist	20	external	M10	15	1500	-0.23799208943612357	0.004647646405267423	E1 better	post hoc	Lasso CV 1se
+ist	20	external	M11	15	1500	-0.006604709571428594	0.0014168811548962434	E1 better	post hoc	Elastic net CV
+ist	20	external	M13	15	1500	-0.0030431724427399027	6.168772045129744e-4	E1 better	post hoc	E1 lasso
+ist	20	external	M15	15	1500	-0.017333299915914858	0.001608555341016086	E1 better	post hoc	E2 corrected
+ist	20	internal	M01	15	1500	-0.09652701206852056	0.001671825616855869	E1 better	post hoc	ML
+ist	20	internal	M02	15	1500	-0.046573505592323476	0.0017242947949823832	E1 better	post hoc	Firth
+ist	20	internal	M04	15	1500	-0.038446324809111594	0.0019409017133677244	E1 better	post hoc	Heuristic
+ist	20	internal	M05	15	1500	-0.010721085444556173	0.0010917065155526791	E1 better	post hoc	Bootstrap
+ist	20	internal	M06	15	1500	-0.004160282659785142	0.001213424448560791	E1 better	post hoc	Ridge CV
+ist	20	internal	M07	15	1500	-0.005103740856591254	0.0015718075438656471	E1 better	post hoc	Ridge AIC
+ist	20	internal	M08	15	1500	-0.0047656508697839295	3.328616581694088e-4	E1 better	post hoc	Ridge evidence (E3)
+ist	20	internal	M09	15	1500	-0.009941454261332982	0.001020923962184159	E1 better	post hoc	Lasso CV min
+ist	20	internal	M10	15	1500	-0.3167532409458293	0.0038784595321767804	E1 better	post hoc	Lasso CV 1se
+ist	20	internal	M11	15	1500	-0.013013395658533086	0.0014068231222489347	E1 better	post hoc	Elastic net CV
+ist	20	internal	M13	15	1500	-0.005347675225638741	8.993719894382213e-4	E1 better	post hoc	E1 lasso
+ist	20	internal	M15	15	1500	-0.018069566999814372	0.0015836523954055352	E1 better	post hoc	E2 corrected
+nwtco	5	external	M01	2	200	-0.12652103903737336	0.016139428447911122	E1 better	post hoc	ML
+nwtco	5	external	M04	2	197	-0.026773914725687048	0.010184088254155219	E1 better	post hoc	Heuristic
+nwtco	5	external	M05	2	200	-0.003556935005660039	0.009587782803591797	no difference	post hoc	Bootstrap
+nwtco	5	external	M06	2	199	0.0037937689328062796	0.009875026341597136	no difference	post hoc	Ridge CV
+nwtco	5	external	M07	2	200	-8.326672684688674e-17	0.006031008251368039	no difference	post hoc	Ridge AIC
+nwtco	5	external	M08	2	200	-0.004260312105228953	0.005669412091969853	no difference	post hoc	Ridge evidence (E3)
+nwtco	5	external	M09	2	190	-0.011281270146279665	0.012174017010863828	no difference	post hoc	Lasso CV min
+nwtco	5	external	M10	1	3	-0.4970627659129966	0.3037104282133376	no difference	post hoc	Lasso CV 1se
+nwtco	5	external	M11	2	190	-0.003868120333790026	0.016259745628700934	no difference	post hoc	Elastic net CV
+nwtco	5	external	M13	2	184	0.0010443348361607319	0.009430107428080193	no difference	post hoc	E1 lasso
+nwtco	5	external	M15	2	104	-0.20046555137293404	0.07694089681645239	E1 better	post hoc	E2 corrected
+nwtco	5	internal	M01	2	200	-0.11658744562557516	0.02582197900090573	E1 better	post hoc	ML
+nwtco	5	internal	M04	2	197	-0.017667607045266265	0.009366107471415178	no difference	post hoc	Heuristic
+nwtco	5	internal	M05	2	200	0.005805696544998101	0.009487820431760309	no difference	post hoc	Bootstrap
+nwtco	5	internal	M06	2	199	-9.019086582950919e-4	0.010892211071702176	no difference	post hoc	Ridge CV
+nwtco	5	internal	M07	2	200	0	0.005387282218518148	no difference	post hoc	Ridge AIC
+nwtco	5	internal	M08	2	200	-6.330876187462531e-4	0.006634936568322609	no difference	post hoc	Ridge evidence (E3)
+nwtco	5	internal	M09	2	190	0.0015041132984792704	0.012972545113404028	no difference	post hoc	Lasso CV min
+nwtco	5	internal	M10	1	3	-0.6349193175864627	0.3788702048132992	no difference	post hoc	Lasso CV 1se
+nwtco	5	internal	M11	2	190	0.004461917314954322	0.01453928587438002	no difference	post hoc	Elastic net CV
+nwtco	5	internal	M13	2	184	-0.002413129682206361	0.007381276279049299	no difference	post hoc	E1 lasso
+nwtco	5	internal	M15	2	104	-0.40719100720790735	0.10271584523967825	E1 better	post hoc	E2 corrected
+nwtco	10	external	M01	2	200	-0.06632362786217572	0.01632650491436941	E1 better	post hoc	ML
+nwtco	10	external	M04	2	200	-0.00574074258578533	0.002954182272284919	no difference	post hoc	Heuristic
+nwtco	10	external	M05	2	200	0.0010867876627905504	0.0037144682039304483	no difference	post hoc	Bootstrap
+nwtco	10	external	M06	2	200	0.00351806252669265	0.004185217512334369	no difference	post hoc	Ridge CV
+nwtco	10	external	M07	2	200	-2.7755575615628914e-16	0.004719911033376278	no difference	post hoc	Ridge AIC
+nwtco	10	external	M08	2	200	-0.0038649339386122583	0.0038991766776917984	no difference	post hoc	Ridge evidence (E3)
+nwtco	10	external	M09	2	200	-0.005223673750258423	0.009819008772674928	no difference	post hoc	Lasso CV min
+nwtco	10	external	M10	2	5	-2.236786020789622	0.827332647746013	E1 better	post hoc	Lasso CV 1se
+nwtco	10	external	M11	2	200	-3.3570963618356764e-4	0.011088071418140315	no difference	post hoc	Elastic net CV
+nwtco	10	external	M13	2	199	-0.00627258226245081	0.004686947621841371	no difference	post hoc	E1 lasso
+nwtco	10	external	M15	2	197	-0.040768023359591676	0.023682686841058325	no difference	post hoc	E2 corrected
+nwtco	10	internal	M01	2	200	-0.06907404907275647	0.012524179795356851	E1 better	post hoc	ML
+nwtco	10	internal	M04	2	200	-0.006436741093275383	0.0033632125277905634	no difference	post hoc	Heuristic
+nwtco	10	internal	M05	2	200	0.0074483723596030504	0.004162073210884824	no difference	post hoc	Bootstrap
+nwtco	10	internal	M06	2	200	-0.006474668060661631	0.006183855537885939	no difference	post hoc	Ridge CV
+nwtco	10	internal	M07	2	200	0	0.004355224345596239	no difference	post hoc	Ridge AIC
+nwtco	10	internal	M08	2	200	-0.002481031209229073	0.0035679491573493024	no difference	post hoc	Ridge evidence (E3)
+nwtco	10	internal	M09	2	200	0.0017870321061619066	0.0113650948824712	no difference	post hoc	Lasso CV min
+nwtco	10	internal	M10	2	5	-1.9570801699757199	0.8681686465077824	E1 better	post hoc	Lasso CV 1se
+nwtco	10	internal	M11	2	200	-0.0072675360338062545	0.010096858510243993	no difference	post hoc	Elastic net CV
+nwtco	10	internal	M13	2	199	-9.853173106968427e-4	0.0049095452849326655	no difference	post hoc	E1 lasso
+nwtco	10	internal	M15	2	197	-0.0640839740134217	0.015618016861871828	E1 better	post hoc	E2 corrected
+nwtco	20	external	M01	2	200	-0.048907124292533466	0.005942324754741572	E1 better	post hoc	ML
+nwtco	20	external	M04	2	200	-0.0020620861467403606	0.0013734210128995444	no difference	post hoc	Heuristic
+nwtco	20	external	M05	2	200	-0.0023574487107796416	0.0017710018593161563	no difference	post hoc	Bootstrap
+nwtco	20	external	M06	2	200	0.004468171632766305	0.0011803515179724339	E1 worse	post hoc	Ridge CV
+nwtco	20	external	M07	2	200	-0.006943164543578767	0.0024678882113011893	E1 better	post hoc	Ridge AIC
+nwtco	20	external	M08	2	200	-0.0013323325353704896	0.0012995525471076604	no difference	post hoc	Ridge evidence (E3)
+nwtco	20	external	M09	2	200	-0.015337182408508787	0.006620906416769935	E1 better	post hoc	Lasso CV min
+nwtco	20	external	M10	2	16	-4.5854542054426455	0.9653559190882957	E1 better	post hoc	Lasso CV 1se
+nwtco	20	external	M11	2	200	-0.010153489600165988	0.006972219624014161	no difference	post hoc	Elastic net CV
+nwtco	20	external	M13	2	200	-0.007761957958165949	0.0019422418716832683	E1 better	post hoc	E1 lasso
+nwtco	20	external	M15	2	200	-0.001300428075830723	0.0019708503740950667	no difference	post hoc	E2 corrected
+nwtco	20	internal	M01	2	200	-0.040897402225204965	0.010648669358912897	E1 better	post hoc	ML
+nwtco	20	internal	M04	2	200	-0.004636967720244217	0.001629484344113723	E1 better	post hoc	Heuristic
+nwtco	20	internal	M05	2	200	8.773459244795223e-4	0.0014391869638661716	no difference	post hoc	Bootstrap
+nwtco	20	internal	M06	2	200	0.005094360184681734	0.0015485144301264412	E1 worse	post hoc	Ridge CV
+nwtco	20	internal	M07	2	200	-3.3306690738754696e-16	0.0025418044766953103	no difference	post hoc	Ridge AIC
+nwtco	20	internal	M08	2	200	-0.0020419333126703854	0.001121132897279913	no difference	post hoc	Ridge evidence (E3)
+nwtco	20	internal	M09	2	200	-0.005198183707631671	0.004971706411016766	no difference	post hoc	Lasso CV min
+nwtco	20	internal	M10	2	16	-4.038921351359021	0.8925491484777	E1 better	post hoc	Lasso CV 1se
+nwtco	20	internal	M11	2	200	-0.006413216796410048	0.00492857585033466	no difference	post hoc	Elastic net CV
+nwtco	20	internal	M13	2	200	0.001881947142350876	0.0021705151093859803	no difference	post hoc	E1 lasso
+nwtco	20	internal	M15	2	200	-0.009271133373870866	0.0029019614552605565	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	5	external	M01	2	200	-0.2487661766137737	0.013520203357437205	E1 better	post hoc	ML
+rotterdam_gbsg	5	external	M04	2	199	-0.05692862144175964	0.01449048985957482	E1 better	post hoc	Heuristic
+rotterdam_gbsg	5	external	M05	2	200	-0.04564245565770733	0.01252368730477377	E1 better	post hoc	Bootstrap
+rotterdam_gbsg	5	external	M06	2	200	0.0020061201070459556	0.011927599314158899	no difference	post hoc	Ridge CV
+rotterdam_gbsg	5	external	M07	2	200	-7.575523222349556e-4	0.014066452065471878	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	5	external	M08	2	200	-0.012114340918753769	0.007903127187723125	no difference	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	5	external	M09	2	195	-0.006851882038431567	0.014202940505304318	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	5	external	M10	2	7	-2.7395478855210067	0.9615821648937813	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	5	external	M11	2	197	-7.050223259079946e-4	0.01321825082124431	no difference	post hoc	Elastic net CV
+rotterdam_gbsg	5	external	M13	2	187	-0.01391120702470966	0.008469194437280081	no difference	post hoc	E1 lasso
+rotterdam_gbsg	5	external	M15	2	68	-0.6785335910461655	0.21844208579742494	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	5	internal	M01	2	200	-0.21608156184876698	0.01601961182894517	E1 better	post hoc	ML
+rotterdam_gbsg	5	internal	M04	2	199	-0.028599531361714114	0.012209372050612653	E1 better	post hoc	Heuristic
+rotterdam_gbsg	5	internal	M05	2	200	-8.81175447401128e-5	0.016041635463657073	no difference	post hoc	Bootstrap
+rotterdam_gbsg	5	internal	M06	2	200	0.002169890210395542	0.012281898867780958	no difference	post hoc	Ridge CV
+rotterdam_gbsg	5	internal	M07	2	200	-8.326672684688674e-17	0.010648502503923974	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	5	internal	M08	2	200	-0.004019970638130199	0.008474126683037785	no difference	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	5	internal	M09	2	195	0.0036593828410494134	0.010693689370217299	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	5	internal	M10	2	7	-3.4200247493644906	0.780668349417552	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	5	internal	M11	2	197	0.005546097936710015	0.011448025330827808	no difference	post hoc	Elastic net CV
+rotterdam_gbsg	5	internal	M13	2	187	-3.7351774228211454e-4	0.011024101943173431	no difference	post hoc	E1 lasso
+rotterdam_gbsg	5	internal	M15	2	68	-0.7175729107522733	0.25596592864851436	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	10	external	M01	2	200	-0.14486476292288472	0.011258095551998684	E1 better	post hoc	ML
+rotterdam_gbsg	10	external	M04	2	200	-0.02388828363821241	0.006240335983724896	E1 better	post hoc	Heuristic
+rotterdam_gbsg	10	external	M05	2	200	-0.016051987740657636	0.009910652572865847	no difference	post hoc	Bootstrap
+rotterdam_gbsg	10	external	M06	2	200	-0.01262009086175328	0.011031453072219092	no difference	post hoc	Ridge CV
+rotterdam_gbsg	10	external	M07	2	200	-0.015441464479119288	0.008700625976832242	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	10	external	M08	2	200	-0.00517888599875696	0.006738668508066219	no difference	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	10	external	M09	2	200	-0.005561876502572172	0.009271275751596336	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	10	external	M10	2	10	-3.8089541371506996	0.8811173420855933	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	10	external	M11	2	200	-0.01551998147496686	0.009696626403556915	no difference	post hoc	Elastic net CV
+rotterdam_gbsg	10	external	M13	2	200	-0.011506830945106933	0.007071301992682074	no difference	post hoc	E1 lasso
+rotterdam_gbsg	10	external	M15	2	189	-0.08947814648903843	0.029299798325697488	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	10	internal	M01	2	200	-0.11953035541970988	0.017110193184075417	E1 better	post hoc	ML
+rotterdam_gbsg	10	internal	M04	2	200	-1.8160109846454553e-7	0.006715139275293633	no difference	post hoc	Heuristic
+rotterdam_gbsg	10	internal	M05	2	200	0.009407011194078274	0.006228685953111949	no difference	post hoc	Bootstrap
+rotterdam_gbsg	10	internal	M06	2	200	-0.011867420226858216	0.011120634762941681	no difference	post hoc	Ridge CV
+rotterdam_gbsg	10	internal	M07	2	200	-8.326672684688674e-17	0.0026185860995095083	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	10	internal	M08	2	200	0.001462137853013079	0.006880901327356951	no difference	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	10	internal	M09	2	200	-0.005583790910960479	0.007838238341702938	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	10	internal	M10	2	10	-3.614371548994251	0.8328157982269979	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	10	internal	M11	2	200	-0.003370627077112831	0.00840227617460886	no difference	post hoc	Elastic net CV
+rotterdam_gbsg	10	internal	M13	2	200	0.004070059756286631	0.008294939868401706	no difference	post hoc	E1 lasso
+rotterdam_gbsg	10	internal	M15	2	189	-0.09827168699624753	0.02522545935018243	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	20	external	M01	1	100	0.02218836712201394	0.03538821433681826	no difference	post hoc	ML
+rotterdam_gbsg	20	external	M04	1	100	0.00590642935392971	0.006613753628271105	no difference	post hoc	Heuristic
+rotterdam_gbsg	20	external	M05	1	100	0.017122626420728815	0.008727181774362954	no difference	post hoc	Bootstrap
+rotterdam_gbsg	20	external	M06	1	100	-0.034646809565843595	0.008239262163138127	E1 better	post hoc	Ridge CV
+rotterdam_gbsg	20	external	M07	1	100	0	2.4369302201413365e-5	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	20	external	M08	1	100	0.015502381119830155	0.00546998317876532	E1 worse	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	20	external	M09	1	100	-0.008791294722495624	0.00587867467561757	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	20	external	M10	1	31	-4.543599051478757	0.43505432998026644	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	20	external	M11	1	100	-0.023173321964332305	0.007428151363008995	E1 better	post hoc	Elastic net CV
+rotterdam_gbsg	20	external	M13	1	100	0.010741891507355716	0.004947839738273781	E1 worse	post hoc	E1 lasso
+rotterdam_gbsg	20	external	M15	1	98	-0.019040384621835105	0.006150433115328559	E1 better	post hoc	E2 corrected
+rotterdam_gbsg	20	internal	M01	1	100	-0.05931884037614943	0.017352460092056578	E1 better	post hoc	ML
+rotterdam_gbsg	20	internal	M04	1	100	0.0031225238201830763	0.0031653966622993512	no difference	post hoc	Heuristic
+rotterdam_gbsg	20	internal	M05	1	100	0.0029053247241755398	0.0057992060399749594	no difference	post hoc	Bootstrap
+rotterdam_gbsg	20	internal	M06	1	100	-0.01158472928168841	0.00906843249514704	no difference	post hoc	Ridge CV
+rotterdam_gbsg	20	internal	M07	1	100	0	7.585577098305542e-17	no difference	post hoc	Ridge AIC
+rotterdam_gbsg	20	internal	M08	1	100	0.004342726597470703	0.004338880940374628	no difference	post hoc	Ridge evidence (E3)
+rotterdam_gbsg	20	internal	M09	1	100	0.004536683918284989	0.006891968040471335	no difference	post hoc	Lasso CV min
+rotterdam_gbsg	20	internal	M10	1	31	-4.0965765977183315	0.38065176102238923	E1 better	post hoc	Lasso CV 1se
+rotterdam_gbsg	20	internal	M11	1	100	-0.008290509654377276	0.004076636663574079	E1 better	post hoc	Elastic net CV
+rotterdam_gbsg	20	internal	M13	1	100	0.004708220132768726	0.006974397568306539	no difference	post hoc	E1 lasso
+rotterdam_gbsg	20	internal	M15	1	98	-0.013445569486070563	0.006455763381439715	E1 better	post hoc	E2 corrected
+trialbench	5	external	M01	5	500	-0.2681146499410988	0.006220331069188635	E1 better	post hoc	ML
+trialbench	5	external	M02	5	500	-0.14212506734344646	0.004702191987672974	E1 better	post hoc	Firth
+trialbench	5	external	M04	5	500	-0.15647329251208636	0.007455833306606677	E1 better	post hoc	Heuristic
+trialbench	5	external	M05	5	500	-0.018561929323721593	0.005329383593520721	E1 better	post hoc	Bootstrap
+trialbench	5	external	M06	5	500	-0.005732951518219065	0.004004332333407065	no difference	post hoc	Ridge CV
+trialbench	5	external	M07	5	500	-0.09213760192029455	0.007217677597489784	E1 better	post hoc	Ridge AIC
+trialbench	5	external	M08	5	500	-0.010927539393859122	0.0036530468755485183	E1 better	post hoc	Ridge evidence (E3)
+trialbench	5	external	M09	5	500	-0.013616041543750592	0.00430284121751936	E1 better	post hoc	Lasso CV min
+trialbench	5	external	M10	5	500	-0.400004989678217	0.015205470589825054	E1 better	post hoc	Lasso CV 1se
+trialbench	5	external	M11	5	500	-0.016662876057949715	0.004231030916883034	E1 better	post hoc	Elastic net CV
+trialbench	5	external	M13	5	500	-0.008580175698303018	0.004480702273185352	no difference	post hoc	E1 lasso
+trialbench	5	external	M15	5	489	-0.284154116944966	0.028900140710637824	E1 better	post hoc	E2 corrected
+trialbench	5	internal	M01	5	500	-0.2814782432165723	0.00692729451701711	E1 better	post hoc	ML
+trialbench	5	internal	M02	5	500	-0.14460741164492258	0.006839220798480765	E1 better	post hoc	Firth
+trialbench	5	internal	M04	5	500	-0.17051962557888337	0.008712409404087015	E1 better	post hoc	Heuristic
+trialbench	5	internal	M05	5	500	-0.016345548962417966	0.004973897389512911	E1 better	post hoc	Bootstrap
+trialbench	5	internal	M06	5	500	-0.017733031218798025	0.004147157218434306	E1 better	post hoc	Ridge CV
+trialbench	5	internal	M07	5	500	-0.09834812277258667	0.008077893887484037	E1 better	post hoc	Ridge AIC
+trialbench	5	internal	M08	5	500	-0.009210978128044067	0.0036891324358947508	E1 better	post hoc	Ridge evidence (E3)
+trialbench	5	internal	M09	5	500	-0.01767996046502316	0.0038064002105813294	E1 better	post hoc	Lasso CV min
+trialbench	5	internal	M10	5	500	-0.4638703947409348	0.01426942953197348	E1 better	post hoc	Lasso CV 1se
+trialbench	5	internal	M11	5	500	-0.02359330496237899	0.00440779378863713	E1 better	post hoc	Elastic net CV
+trialbench	5	internal	M13	5	500	-0.01163546327699112	0.004171234843586397	E1 better	post hoc	E1 lasso
+trialbench	5	internal	M15	5	489	-0.3447105928756012	0.03031951591848454	E1 better	post hoc	E2 corrected
+trialbench	10	external	M01	5	500	-0.1280963220152389	0.005126831780613231	E1 better	post hoc	ML
+trialbench	10	external	M02	5	500	-0.07059939587119432	0.005247315366963194	E1 better	post hoc	Firth
+trialbench	10	external	M04	5	500	-0.05595622683055388	0.004568856871970196	E1 better	post hoc	Heuristic
+trialbench	10	external	M05	5	500	-0.0059367770032273445	0.0022086286164865504	E1 better	post hoc	Bootstrap
+trialbench	10	external	M06	5	500	0.002582658214525302	0.0019759491971466214	no difference	post hoc	Ridge CV
+trialbench	10	external	M07	5	500	-0.04479429784132376	0.003920970946770325	E1 better	post hoc	Ridge AIC
+trialbench	10	external	M08	5	500	-0.011228638463108263	0.0024639732155493344	E1 better	post hoc	Ridge evidence (E3)
+trialbench	10	external	M09	5	500	-0.007684231459206203	0.002683383835595763	E1 better	post hoc	Lasso CV min
+trialbench	10	external	M10	5	500	-0.29443975626669194	0.009733205115320907	E1 better	post hoc	Lasso CV 1se
+trialbench	10	external	M11	5	500	-0.00992092703697205	0.0030716615825192	E1 better	post hoc	Elastic net CV
+trialbench	10	external	M13	5	500	-0.013987647251856906	0.003073553821836948	E1 better	post hoc	E1 lasso
+trialbench	10	external	M15	5	500	-0.01799128426361074	0.002989541453987899	E1 better	post hoc	E2 corrected
+trialbench	10	internal	M01	5	500	-0.14507017597519575	0.0047888357365643616	E1 better	post hoc	ML
+trialbench	10	internal	M02	5	500	-0.08509626667563122	0.0050034199083303045	E1 better	post hoc	Firth
+trialbench	10	internal	M04	5	500	-0.07271783826383812	0.005370177919537505	E1 better	post hoc	Heuristic
+trialbench	10	internal	M05	5	500	-0.008793168330563473	0.0014947692663245988	E1 better	post hoc	Bootstrap
+trialbench	10	internal	M06	5	500	-0.018421631415901883	0.002057518240900784	E1 better	post hoc	Ridge CV
+trialbench	10	internal	M07	5	500	-0.052713093958992194	0.005129812825792776	E1 better	post hoc	Ridge AIC
+trialbench	10	internal	M08	5	500	-0.003934287013937355	0.0028695602998490438	no difference	post hoc	Ridge evidence (E3)
+trialbench	10	internal	M09	5	500	-0.011753353981973991	0.002479633310144812	E1 better	post hoc	Lasso CV min
+trialbench	10	internal	M10	5	500	-0.3700416708321342	0.008219743804389331	E1 better	post hoc	Lasso CV 1se
+trialbench	10	internal	M11	5	500	-0.01905502373249398	0.0021423791274274725	E1 better	post hoc	Elastic net CV
+trialbench	10	internal	M13	5	500	-0.007991269039465764	0.003287363888947606	E1 better	post hoc	E1 lasso
+trialbench	10	internal	M15	5	500	-0.023323584275894517	0.002901462638271005	E1 better	post hoc	E2 corrected
+trialbench	20	external	M01	5	500	-0.0417994038606264	0.0032559816588597023	E1 better	post hoc	ML
+trialbench	20	external	M02	5	500	-0.024993764596858446	0.003014562588204585	E1 better	post hoc	Firth
+trialbench	20	external	M04	5	500	-0.018019501220713118	0.0032645316293446044	E1 better	post hoc	Heuristic
+trialbench	20	external	M05	5	500	-0.002164289626208571	0.001300142775932334	no difference	post hoc	Bootstrap
+trialbench	20	external	M06	5	500	-0.020837103927116168	0.003572987071213076	E1 better	post hoc	Ridge CV
+trialbench	20	external	M07	5	500	-0.015940668373610623	0.0029457177307078515	E1 better	post hoc	Ridge AIC
+trialbench	20	external	M08	5	500	-0.00401270778613797	0.0011154067520353864	E1 better	post hoc	Ridge evidence (E3)
+trialbench	20	external	M09	5	500	-0.00432826392534964	0.0021633204414438128	E1 better	post hoc	Lasso CV min
+trialbench	20	external	M10	5	500	-0.19540767837103942	0.006849648253398388	E1 better	post hoc	Lasso CV 1se
+trialbench	20	external	M11	5	500	-0.0018206169690302755	0.0019433569703345053	no difference	post hoc	Elastic net CV
+trialbench	20	external	M13	5	500	-0.005484325326312767	0.0014467608587604042	E1 better	post hoc	E1 lasso
+trialbench	20	external	M15	5	500	-0.009353451467547482	0.0020996578765529734	E1 better	post hoc	E2 corrected
+trialbench	20	internal	M01	5	500	-0.059985304222680245	0.006117107175398934	E1 better	post hoc	ML
+trialbench	20	internal	M02	5	500	-0.03066146723477242	0.0060886326456829	E1 better	post hoc	Firth
+trialbench	20	internal	M04	5	500	-0.01925878542904056	0.006782937772135794	E1 better	post hoc	Heuristic
+trialbench	20	internal	M05	5	500	-0.002578329257492229	9.939254759295207e-4	E1 better	post hoc	Bootstrap
+trialbench	20	internal	M06	5	500	-0.08745899265380694	0.0013527177010463792	E1 better	post hoc	Ridge CV
+trialbench	20	internal	M07	5	500	-0.01839660972742089	0.006272806570134834	E1 better	post hoc	Ridge AIC
+trialbench	20	internal	M08	5	500	0.002075190791144099	0.0014928847924942019	no difference	post hoc	Ridge evidence (E3)
+trialbench	20	internal	M09	5	500	-0.00836126751144467	0.0016949430564419307	E1 better	post hoc	Lasso CV min
+trialbench	20	internal	M10	5	500	-0.27283749965768767	0.005565661155029773	E1 better	post hoc	Lasso CV 1se
+trialbench	20	internal	M11	5	500	-0.00798228033211038	0.0018286558314561997	E1 better	post hoc	Elastic net CV
+trialbench	20	internal	M13	5	500	0.0024632499558206455	0.002869124458676981	no difference	post hoc	E1 lasso
+trialbench	20	internal	M15	5	500	-0.007160314560885073	0.0038495573099090125	no difference	post hoc	E2 corrected
+uci_heart	5	external	M01	2	200	-0.16142808451039625	0.023791187688981464	E1 better	post hoc	ML
+uci_heart	5	external	M02	2	200	-0.030587345151034784	0.014212463253962852	E1 better	post hoc	Firth
+uci_heart	5	external	M04	2	200	-0.06255002525644004	0.008690451167905133	E1 better	post hoc	Heuristic
+uci_heart	5	external	M05	2	200	-0.03133231786321691	0.007255431163137346	E1 better	post hoc	Bootstrap
+uci_heart	5	external	M06	2	200	-0.06425122769346622	0.01706921564244342	E1 better	post hoc	Ridge CV
+uci_heart	5	external	M07	2	200	-0.030708689984650456	0.003618781228194069	E1 better	post hoc	Ridge AIC
+uci_heart	5	external	M08	2	200	-0.006882895548176754	0.0047422517772371135	no difference	post hoc	Ridge evidence (E3)
+uci_heart	5	external	M09	2	200	-0.006765473167244129	0.006852975284543648	no difference	post hoc	Lasso CV min
+uci_heart	5	external	M10	2	200	-0.5646981541310112	0.029446502868697634	E1 better	post hoc	Lasso CV 1se
+uci_heart	5	external	M11	2	200	-0.03768460428817985	0.013811599156402284	E1 better	post hoc	Elastic net CV
+uci_heart	5	external	M13	2	200	0.005704199891383516	0.0067153336845563495	no difference	post hoc	E1 lasso
+uci_heart	5	external	M15	2	163	-0.503688881335348	0.1161401869837869	E1 better	post hoc	E2 corrected
+uci_heart	5	internal	M01	2	200	-0.2220670327936859	0.01656620787103603	E1 better	post hoc	ML
+uci_heart	5	internal	M02	2	200	-0.0974419861660479	0.01916094958452167	E1 better	post hoc	Firth
+uci_heart	5	internal	M04	2	200	-0.1260653012299665	0.02175457838519	E1 better	post hoc	Heuristic
+uci_heart	5	internal	M05	2	200	-0.03662447193552554	0.00869854091390377	E1 better	post hoc	Bootstrap
+uci_heart	5	internal	M06	2	200	-0.09285225896070373	0.015050781802591732	E1 better	post hoc	Ridge CV
+uci_heart	5	internal	M07	2	200	-0.0416534231252014	0.010900878350926055	E1 better	post hoc	Ridge AIC
+uci_heart	5	internal	M08	2	200	-0.012211578953731955	0.0036359996500926863	E1 better	post hoc	Ridge evidence (E3)
+uci_heart	5	internal	M09	2	200	-0.01564899596522945	0.006905296297871939	E1 better	post hoc	Lasso CV min
+uci_heart	5	internal	M10	2	200	-0.550885685597297	0.021583599576779355	E1 better	post hoc	Lasso CV 1se
+uci_heart	5	internal	M11	2	200	-0.0547828808056037	0.00979209211489271	E1 better	post hoc	Elastic net CV
+uci_heart	5	internal	M13	2	200	-0.014700204920081034	0.009749185760804762	no difference	post hoc	E1 lasso
+uci_heart	5	internal	M15	2	163	-0.5998528818844194	0.12689227384841273	E1 better	post hoc	E2 corrected

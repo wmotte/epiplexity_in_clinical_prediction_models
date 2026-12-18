@@ -1,0 +1,12 @@
+dataset	control	method	status	n	rate
+gusto	FALSE	M01	fallback	13	0.0030952380952380953
+gusto	TRUE	M01	fallback	25	0.25
+ist	FALSE	M01	fallback	4156	0.9235555555555556
+ist	TRUE	M01	fallback	64	0.64
+nwtco	FALSE	M15	error: baseline refit did not converge	4	0.006666666666666667
+nwtco	TRUE	M15	error: baseline refit did not converge	1	0.01
+rotterdam_gbsg	FALSE	M15	error: baseline refit did not converge	11	0.022
+rotterdam_gbsg	TRUE	M15	error: baseline refit did not converge	3	0.03
+trialbench	FALSE	M01	fallback	300	0.2
+uci_heart	FALSE	M01	fallback	27	0.135
+uci_heart	TRUE	M01	fallback	19	0.19

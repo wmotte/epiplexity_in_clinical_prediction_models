@@ -1,0 +1,15 @@
+run: 2026-11-10 07:58:09 (full)
+R: R version 4.6.1 (2026-06-24)
+platform: aarch64-apple-darwin23
+BLAS: /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib (VECLIB_MAXIMUM_THREADS=1)
+seed: 20261109
+workers: 8
+git: e962a53
+epiplexr 0.0.0.9000
+glmnet 5.2
+mgcv 1.9.4
+brglm2 1.1.1
+survival 3.8.6
+predtools 0.0.3
+furrr 0.4.0
+future 1.82.0

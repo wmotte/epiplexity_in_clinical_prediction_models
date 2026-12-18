@@ -1,0 +1,777 @@
+dataset	epv	validation	measure	comparator	n_units	diff_mean	mcse	verdict	label
+gusto	5	external	abs_dev	M01	14	1.897012278377283e-4	0.005771283387934155	no difference	ML
+gusto	5	external	abs_dev	M02	14	0.028050645290167285	0.005033049967906607	E1 worse	Firth
+gusto	5	external	abs_dev	M04	14	0.004274807297036057	0.0027634983343866174	no difference	Heuristic
+gusto	5	external	abs_dev	M05	14	0.016275323351786157	0.002560600764066979	E1 worse	Bootstrap
+gusto	5	external	abs_dev	M06	14	-0.019662453140535087	0.002755225619643517	E1 better	Ridge CV
+gusto	5	external	abs_dev	M07	14	0.006661074298089138	0.002053600738773855	E1 worse	Ridge AIC
+gusto	5	external	abs_dev	M08	14	0.012720575037620405	0.001608567189056986	E1 worse	Ridge evidence (E3)
+gusto	5	external	abs_dev	M09	14	0.02024706244118232	0.0035669874904291714	E1 worse	Lasso CV min
+gusto	5	external	abs_dev	M10	14	-1.2535715025577503	0.04587766985730838	E1 better	Lasso CV 1se
+gusto	5	external	abs_dev	M11	14	0.016134799195441793	0.003321753680983423	E1 worse	Elastic net CV
+gusto	5	external	abs_dev	M13	14	0.023275337525831337	0.004438759809528796	E1 worse	E1 lasso
+gusto	5	external	abs_dev	M15	14	-1.243805380263419	0.6171082517799463	E1 better	E2 corrected
+gusto	5	external	loss	M00	14	-0.03471840053625044	1.2728300634307118e-4	E1 better	Intercept only
+gusto	5	external	loss	M01	14	-0.0020513225071240493	1.7726628623959754e-4	E1 better	ML
+gusto	5	external	loss	M02	14	-4.3749008510736973e-4	7.685475289789363e-5	E1 better	Firth
+gusto	5	external	loss	M04	14	-8.622040344501191e-4	1.2274333055553062e-4	E1 better	Heuristic
+gusto	5	external	loss	M05	14	-5.525801475690332e-4	1.144289920582157e-4	E1 better	Bootstrap
+gusto	5	external	loss	M06	14	-1.6382133909828794e-4	2.8876518401478004e-5	E1 better	Ridge CV
+gusto	5	external	loss	M07	14	-2.54855531321727e-4	3.2395011872934294e-5	E1 better	Ridge AIC
+gusto	5	external	loss	M08	14	5.151145329109878e-5	1.912761899881506e-5	E1 worse	Ridge evidence (E3)
+gusto	5	external	loss	M09	14	-0.0012396444018839767	7.408942462213135e-5	E1 better	Lasso CV min
+gusto	5	external	loss	M10	14	-0.02309417917735764	2.65484730723048e-4	E1 better	Lasso CV 1se
+gusto	5	external	loss	M11	14	-7.650552317894577e-4	5.481911073804285e-5	E1 better	Elastic net CV
+gusto	5	external	loss	M13	14	-9.087339043357109e-4	5.1583015024501524e-5	E1 better	E1 lasso
+gusto	5	external	loss	M15	14	-0.004452898290666576	2.0107199817892687e-4	E1 better	E2 corrected
+gusto	5	internal	abs_dev	M01	14	-0.0286406903463634	0.005720575008106858	E1 better	ML
+gusto	5	internal	abs_dev	M02	14	0.004200381232272142	0.0050776925845992344	no difference	Firth
+gusto	5	internal	abs_dev	M04	14	-0.005190871526742094	0.0027543182730631823	no difference	Heuristic
+gusto	5	internal	abs_dev	M05	14	0.01077037603894672	0.0025880739173731655	E1 worse	Bootstrap
+gusto	5	internal	abs_dev	M06	14	-0.018285103365566446	0.0027155242876784414	E1 better	Ridge CV
+gusto	5	internal	abs_dev	M07	14	-6.418272036157736e-5	0.002013774037710778	no difference	Ridge AIC
+gusto	5	internal	abs_dev	M08	14	0.009380122526000347	0.0015875019644408155	E1 worse	Ridge evidence (E3)
+gusto	5	internal	abs_dev	M09	14	0.012511454991017008	0.003373174658359702	E1 worse	Lasso CV min
+gusto	5	internal	abs_dev	M10	14	-1.2266067038493988	0.04498072701427712	E1 better	Lasso CV 1se
+gusto	5	internal	abs_dev	M11	14	0.01237968541786885	0.0031280502348740953	E1 worse	Elastic net CV
+gusto	5	internal	abs_dev	M13	14	0.01339883093916009	0.004027720092864552	E1 worse	E1 lasso
+gusto	5	internal	abs_dev	M15	14	-1.1855593209592463	0.5747963029333688	E1 better	E2 corrected
+gusto	5	internal	loss	M00	14	-0.033598293502061324	1.0222293743061521e-4	E1 better	Intercept only
+gusto	5	internal	loss	M01	14	-0.0022472897712727804	1.5846031522600786e-4	E1 better	ML
+gusto	5	internal	loss	M02	14	-6.499273035252981e-4	7.555498025775485e-5	E1 better	Firth
+gusto	5	internal	loss	M04	14	-9.25154008954031e-4	1.0714880374867635e-4	E1 better	Heuristic
+gusto	5	internal	loss	M05	14	-5.977394416509555e-4	1.0403373663574299e-4	E1 better	Bootstrap
+gusto	5	internal	loss	M06	14	-1.6658499121223697e-4	2.684259829119953e-5	E1 better	Ridge CV
+gusto	5	internal	loss	M07	14	-3.0499174034168586e-4	3.065969243567058e-5	E1 better	Ridge AIC
+gusto	5	internal	loss	M08	14	1.7760929559503416e-5	1.7502467982142895e-5	no difference	Ridge evidence (E3)
+gusto	5	internal	loss	M09	14	-0.0012965828456013222	6.78013761993385e-5	E1 better	Lasso CV min
+gusto	5	internal	loss	M10	14	-0.022415916247850734	2.4927552677916784e-4	E1 better	Lasso CV 1se
+gusto	5	internal	loss	M11	14	-8.107781134233782e-4	5.125149139859021e-5	E1 better	Elastic net CV
+gusto	5	internal	loss	M13	14	-9.811612312359407e-4	5.023705928402723e-5	E1 better	E1 lasso
+gusto	5	internal	loss	M15	14	-0.004242232599485086	1.9100877669565655e-4	E1 better	E2 corrected
+gusto	10	external	abs_dev	M01	14	0.015556901231776079	0.002666539709299462	E1 worse	ML
+gusto	10	external	abs_dev	M02	14	0.020726671124860555	0.002378924633026513	E1 worse	Firth
+gusto	10	external	abs_dev	M04	14	0.007108348105865762	0.001017126560900343	E1 worse	Heuristic
+gusto	10	external	abs_dev	M05	14	0.011356704314602782	9.941969573837312e-4	E1 worse	Bootstrap
+gusto	10	external	abs_dev	M06	14	-0.003919410648114773	0.0010306048936235468	E1 better	Ridge CV
+gusto	10	external	abs_dev	M07	14	0.005966269858596247	9.777229097977678e-4	E1 worse	Ridge AIC
+gusto	10	external	abs_dev	M08	14	0.005302047011111882	7.22261510280998e-4	E1 worse	Ridge evidence (E3)
+gusto	10	external	abs_dev	M09	14	0.016880916229676367	0.0017716983845964898	E1 worse	Lasso CV min
+gusto	10	external	abs_dev	M10	14	-1.0189328257082222	0.031377414885952484	E1 better	Lasso CV 1se
+gusto	10	external	abs_dev	M11	14	0.013458433226043398	0.0014146898575733615	E1 worse	Elastic net CV
+gusto	10	external	abs_dev	M13	14	0.013912415885899603	0.001213632089016155	E1 worse	E1 lasso
+gusto	10	external	abs_dev	M15	14	-0.019776899130114725	0.002010681721893912	E1 better	E2 corrected
+gusto	10	external	loss	M00	14	-0.038223117571544674	7.054381006636179e-5	E1 better	Intercept only
+gusto	10	external	loss	M01	14	-3.0058382079032253e-4	3.001562439923427e-5	E1 better	ML
+gusto	10	external	loss	M02	14	-6.582338904153194e-5	2.678753751682159e-5	E1 better	Firth
+gusto	10	external	loss	M04	14	-1.0638893567009736e-4	1.5762997050776552e-5	E1 better	Heuristic
+gusto	10	external	loss	M05	14	-4.478429933331962e-5	1.5397350413130006e-5	E1 better	Bootstrap
+gusto	10	external	loss	M06	14	-3.710860918318335e-5	1.1195732265975524e-5	E1 better	Ridge CV
+gusto	10	external	loss	M07	14	-4.0322767049216825e-5	1.0741586440030539e-5	E1 better	Ridge AIC
+gusto	10	external	loss	M08	14	2.368134569570372e-5	7.576022594544821e-6	E1 worse	Ridge evidence (E3)
+gusto	10	external	loss	M09	14	-3.080012280119334e-4	2.393952064392058e-5	E1 better	Lasso CV min
+gusto	10	external	loss	M10	14	-0.017461615955420656	2.019793786931996e-4	E1 better	Lasso CV 1se
+gusto	10	external	loss	M11	14	-2.1058265124943644e-4	1.849881549602068e-5	E1 better	Elastic net CV
+gusto	10	external	loss	M13	14	-3.007035079067268e-4	1.6908385740486724e-5	E1 better	E1 lasso
+gusto	10	external	loss	M15	14	-2.927739070889304e-4	2.3647802639561903e-5	E1 better	E2 corrected
+gusto	10	internal	abs_dev	M01	14	-0.0064223815660268465	0.002896801083781989	E1 better	ML
+gusto	10	internal	abs_dev	M02	14	0.002887421860809228	0.002607692783224434	no difference	Firth
+gusto	10	internal	abs_dev	M04	14	9.676111147611792e-4	0.001077854234562123	no difference	Heuristic
+gusto	10	internal	abs_dev	M05	14	0.0065527995602495505	0.001052849250059928	E1 worse	Bootstrap
+gusto	10	internal	abs_dev	M06	14	-0.0047962028041214945	9.755564295675917e-4	E1 better	Ridge CV
+gusto	10	internal	abs_dev	M07	14	0.0010231352022586548	0.001022627301371958	no difference	Ridge AIC
+gusto	10	internal	abs_dev	M08	14	0.0027907102594618345	7.377542726286389e-4	E1 worse	Ridge evidence (E3)
+gusto	10	internal	abs_dev	M09	14	0.007937217239576506	0.0018502648323134986	E1 worse	Lasso CV min
+gusto	10	internal	abs_dev	M10	14	-0.9993981932885051	0.030089164301023895	E1 better	Lasso CV 1se
+gusto	10	internal	abs_dev	M11	14	0.008378521233101004	0.0014334227022442514	E1 worse	Elastic net CV
+gusto	10	internal	abs_dev	M13	14	0.007863071877168571	0.001331442125595559	E1 worse	E1 lasso
+gusto	10	internal	abs_dev	M15	14	-0.02141851241847573	0.0018760540923145504	E1 better	E2 corrected
+gusto	10	internal	loss	M00	14	-0.03705955113014943	4.8576970145233506e-5	E1 better	Intercept only
+gusto	10	internal	loss	M01	14	-4.1350414139795625e-4	2.9190805030388085e-5	E1 better	ML
+gusto	10	internal	loss	M02	14	-1.91445722134667e-4	2.6006682270550716e-5	E1 better	Firth
+gusto	10	internal	loss	M04	14	-1.472562898070658e-4	1.4822332299811086e-5	E1 better	Heuristic
+gusto	10	internal	loss	M05	14	-8.628636055803304e-5	1.4424368698769497e-5	E1 better	Bootstrap
+gusto	10	internal	loss	M06	14	-3.608308016264345e-5	9.094988550516896e-6	E1 better	Ridge CV
+gusto	10	internal	loss	M07	14	-6.561597312757821e-5	9.728867577325902e-6	E1 better	Ridge AIC
+gusto	10	internal	loss	M08	14	7.713795466867956e-6	6.782292824001473e-6	no difference	Ridge evidence (E3)
+gusto	10	internal	loss	M09	14	-3.57667760697646e-4	2.1209391344356253e-5	E1 better	Lasso CV min
+gusto	10	internal	loss	M10	14	-0.016891105814142018	1.9839672013823034e-4	E1 better	Lasso CV 1se
+gusto	10	internal	loss	M11	14	-2.3960453179254704e-4	1.5936477242386165e-5	E1 better	Elastic net CV
+gusto	10	internal	loss	M13	14	-3.349819662897903e-4	1.5394015184356717e-5	E1 better	E1 lasso
+gusto	10	internal	loss	M15	14	-2.84847668688696e-4	2.0168636809177856e-5	E1 better	E2 corrected
+gusto	20	external	abs_dev	M01	14	0.009187966554303895	0.0011943764190451582	E1 worse	ML
+gusto	20	external	abs_dev	M02	14	0.009932213434405845	0.0010577068038563034	E1 worse	Firth
+gusto	20	external	abs_dev	M04	14	0.003137489182947795	4.5249539521019765e-4	E1 worse	Heuristic
+gusto	20	external	abs_dev	M05	14	0.0040993834954061795	4.5389730668988733e-4	E1 worse	Bootstrap
+gusto	20	external	abs_dev	M06	14	-0.0015981977007133933	5.308786772294594e-4	E1 better	Ridge CV
+gusto	20	external	abs_dev	M07	14	0.002586879590629986	4.4683019584395385e-4	E1 worse	Ridge AIC
+gusto	20	external	abs_dev	M08	14	0.001707411019706547	3.338989148658901e-4	E1 worse	Ridge evidence (E3)
+gusto	20	external	abs_dev	M09	14	0.007691369635582605	8.438750253524214e-4	E1 worse	Lasso CV min
+gusto	20	external	abs_dev	M10	14	-0.5971773971732067	0.008015655413384334	E1 better	Lasso CV 1se
+gusto	20	external	abs_dev	M11	14	0.0059795300882716056	6.90436643195788e-4	E1 worse	Elastic net CV
+gusto	20	external	abs_dev	M13	14	0.0056488863881393875	5.531306692023387e-4	E1 worse	E1 lasso
+gusto	20	external	abs_dev	M15	14	9.69319253277443e-4	4.4928498567657594e-4	E1 worse	E2 corrected
+gusto	20	external	loss	M00	14	-0.04001455179988692	4.3229763320102746e-5	E1 better	Intercept only
+gusto	20	external	loss	M01	14	-4.84467567304097e-5	1.0482541091576732e-5	E1 better	ML
+gusto	20	external	loss	M02	14	7.642855777128138e-6	9.605897428390487e-6	no difference	Firth
+gusto	20	external	loss	M04	14	-1.735899368616485e-5	5.758286538280981e-6	E1 better	Heuristic
+gusto	20	external	loss	M05	14	-5.545289154387856e-6	5.722269800514963e-6	no difference	Bootstrap
+gusto	20	external	loss	M06	14	7.569851436374562e-6	5.442049081507319e-6	no difference	Ridge CV
+gusto	20	external	loss	M07	14	-5.685581850375593e-6	3.934052801971772e-6	no difference	Ridge AIC
+gusto	20	external	loss	M08	14	5.228937904327079e-6	3.1356476209637215e-6	no difference	Ridge evidence (E3)
+gusto	20	external	loss	M09	14	-5.785413641449379e-5	8.603202318258183e-6	E1 better	Lasso CV min
+gusto	20	external	loss	M10	14	-0.012303282287308391	0.00012580470869158909	E1 better	Lasso CV 1se
+gusto	20	external	loss	M11	14	-3.982751450436286e-5	7.162658802680121e-6	E1 better	Elastic net CV
+gusto	20	external	loss	M13	14	-7.812658676256184e-5	6.4813445464242675e-6	E1 better	E1 lasso
+gusto	20	external	loss	M15	14	-2.534478664198455e-5	5.744877849617412e-6	E1 better	E2 corrected
+gusto	20	internal	abs_dev	M01	14	-0.004451253723392338	0.001472830624225912	E1 better	ML
+gusto	20	internal	abs_dev	M02	14	-9.588068843249007e-4	0.0013163834996760605	no difference	Firth
+gusto	20	internal	abs_dev	M04	14	-0.001027363360108838	5.331449694685917e-4	no difference	Heuristic
+gusto	20	internal	abs_dev	M05	14	8.196202021538486e-4	5.244925204212977e-4	no difference	Bootstrap
+gusto	20	internal	abs_dev	M06	14	0.0022287142423579637	5.854899617810463e-4	E1 worse	Ridge CV
+gusto	20	internal	abs_dev	M07	14	-0.00121205174410341	5.09678227332192e-4	E1 better	Ridge AIC
+gusto	20	internal	abs_dev	M08	14	-4.6622486006805855e-4	3.6582319079349427e-4	no difference	Ridge evidence (E3)
+gusto	20	internal	abs_dev	M09	14	0.0010473852777732444	9.881619651058925e-4	no difference	Lasso CV min
+gusto	20	internal	abs_dev	M10	14	-0.5920274733448742	0.007896196749694228	E1 better	Lasso CV 1se
+gusto	20	internal	abs_dev	M11	14	0.0021759515290893177	7.770696479504423e-4	E1 worse	Elastic net CV
+gusto	20	internal	abs_dev	M13	14	0.0012544014854193111	6.699719714077515e-4	no difference	E1 lasso
+gusto	20	internal	abs_dev	M15	14	-0.00242909686092407	4.6458703696891727e-4	E1 better	E2 corrected
+gusto	20	internal	loss	M00	14	-0.03878773237738253	2.537671567135397e-5	E1 better	Intercept only
+gusto	20	internal	loss	M01	14	-1.1526180307014663e-4	1.04657339404033e-5	E1 better	ML
+gusto	20	internal	loss	M02	14	-6.196180947468274e-5	9.528842168182667e-6	E1 better	Firth
+gusto	20	internal	loss	M04	14	-4.461039335271612e-5	5.499092045772024e-6	E1 better	Heuristic
+gusto	20	internal	loss	M05	14	-2.999901062594589e-5	5.441279143611424e-6	E1 better	Bootstrap
+gusto	20	internal	loss	M06	14	2.4672761555173233e-5	4.633673479598328e-6	E1 worse	Ridge CV
+gusto	20	internal	loss	M07	14	-2.5849877390416806e-5	3.5670575521150426e-6	E1 better	Ridge AIC
+gusto	20	internal	loss	M08	14	-6.71778114231287e-6	2.73824860205081e-6	E1 better	Ridge evidence (E3)
+gusto	20	internal	loss	M09	14	-1.0144899495058014e-4	7.924644109695147e-6	E1 better	Lasso CV min
+gusto	20	internal	loss	M10	14	-0.011815822431608218	1.227260314619841e-4	E1 better	Lasso CV 1se
+gusto	20	internal	loss	M11	14	-6.941787768784852e-5	6.385089327687148e-6	E1 better	Elastic net CV
+gusto	20	internal	loss	M13	14	-1.0923377240556678e-4	6.022858815153586e-6	E1 better	E1 lasso
+gusto	20	internal	loss	M15	14	-4.7743809524768576e-5	5.2525248619249985e-6	E1 better	E2 corrected
+ist	5	external	abs_dev	M01	15	-0.16060854943744687	0.005335053852385166	E1 better	ML
+ist	5	external	abs_dev	M02	15	-0.06072213727853988	0.00472641313212135	E1 better	Firth
+ist	5	external	abs_dev	M04	15	-0.04149696208088794	0.0042796224512423285	E1 better	Heuristic
+ist	5	external	abs_dev	M05	15	-0.005759103120611272	0.0033557710411405615	no difference	Bootstrap
+ist	5	external	abs_dev	M06	15	-0.031734750496941	0.0024110912231963704	E1 better	Ridge CV
+ist	5	external	abs_dev	M07	15	-0.011367379511192597	0.002331252809339998	E1 better	Ridge AIC
+ist	5	external	abs_dev	M08	15	0.004732218011740766	0.0015670078620115156	E1 worse	Ridge evidence (E3)
+ist	5	external	abs_dev	M09	15	-0.02927400086234174	0.0031236685375218196	E1 better	Lasso CV min
+ist	5	external	abs_dev	M10	15	-0.6797259272442729	0.013889492708939364	E1 better	Lasso CV 1se
+ist	5	external	abs_dev	M11	15	-0.03526555798438114	0.0031152749155179253	E1 better	Elastic net CV
+ist	5	external	abs_dev	M13	15	0.007630167769245134	0.002342222658341671	E1 worse	E1 lasso
+ist	5	external	abs_dev	M15	15	-0.580399122115845	0.05148068098484347	E1 better	E2 corrected
+ist	5	external	loss	M00	15	-0.11241325157078315	4.3745352181647406e-4	E1 better	Intercept only
+ist	5	external	loss	M01	15	-0.0322586767585554	7.07027669027423e-4	E1 better	ML
+ist	5	external	loss	M02	15	-0.013644381990826456	3.2549439477017847e-4	E1 better	Firth
+ist	5	external	loss	M04	15	-0.015767074687780273	4.806494179992286e-4	E1 better	Heuristic
+ist	5	external	loss	M05	15	-0.011476408096098019	4.043009080696332e-4	E1 better	Bootstrap
+ist	5	external	loss	M06	15	9.834300744466986e-5	9.402846638073593e-5	no difference	Ridge CV
+ist	5	external	loss	M07	15	-0.002718628090085665	1.694708603256595e-4	E1 better	Ridge AIC
+ist	5	external	loss	M08	15	-5.496672064724378e-4	6.958791909141187e-5	E1 better	Ridge evidence (E3)
+ist	5	external	loss	M09	15	-6.967008363000806e-4	2.4033031647250337e-4	E1 better	Lasso CV min
+ist	5	external	loss	M10	15	-0.02111061529954608	5.020196510002907e-4	E1 better	Lasso CV 1se
+ist	5	external	loss	M11	15	5.932461850308562e-4	1.9961138427649914e-4	E1 worse	Elastic net CV
+ist	5	external	loss	M13	15	-1.1027392168612198e-4	1.8464099967115417e-4	no difference	E1 lasso
+ist	5	external	loss	M15	15	-0.020550915099651776	6.138884782459277e-4	E1 better	E2 corrected
+ist	5	internal	abs_dev	M01	15	-0.21025791536950503	0.004919864710128578	E1 better	ML
+ist	5	internal	abs_dev	M02	15	-0.09124243488659892	0.0047654667655450565	E1 better	Firth
+ist	5	internal	abs_dev	M04	15	-0.06047594408363247	0.004400831646487504	E1 better	Heuristic
+ist	5	internal	abs_dev	M05	15	-0.011847092913898042	0.003083479013128325	E1 better	Bootstrap
+ist	5	internal	abs_dev	M06	15	-0.042641224248117685	0.00246548137769946	E1 better	Ridge CV
+ist	5	internal	abs_dev	M07	15	-0.020829051216826044	0.0023208962582223686	E1 better	Ridge AIC
+ist	5	internal	abs_dev	M08	15	2.0056969927483275e-4	0.0016105357182760725	no difference	Ridge evidence (E3)
+ist	5	internal	abs_dev	M09	15	-0.03462680669055641	0.0027266449655658008	E1 better	Lasso CV min
+ist	5	internal	abs_dev	M10	15	-0.6962811783837195	0.012871276038363725	E1 better	Lasso CV 1se
+ist	5	internal	abs_dev	M11	15	-0.04198381536787148	0.0028302585491313714	E1 better	Elastic net CV
+ist	5	internal	abs_dev	M13	15	0.004825255680805898	0.002440461487299499	no difference	E1 lasso
+ist	5	internal	abs_dev	M15	15	-0.6240355907360898	0.0546553261254829	E1 better	E2 corrected
+ist	5	internal	loss	M00	15	-0.10944101479616462	1.9619150618780396e-4	E1 better	Intercept only
+ist	5	internal	loss	M01	15	-0.02929978854113019	4.897279997761031e-4	E1 better	ML
+ist	5	internal	loss	M02	15	-0.012938091358354	2.315329923762523e-4	E1 better	Firth
+ist	5	internal	loss	M04	15	-0.015122526051237832	3.198665577052606e-4	E1 better	Heuristic
+ist	5	internal	loss	M05	15	-0.011723392393628723	2.663742705105227e-4	E1 better	Bootstrap
+ist	5	internal	loss	M06	15	-1.878297346668024e-4	6.295628342290865e-5	E1 better	Ridge CV
+ist	5	internal	loss	M07	15	-0.0021549710782223027	1.2444322525078194e-4	E1 better	Ridge AIC
+ist	5	internal	loss	M08	15	-3.698380508668902e-4	4.6521942497452456e-5	E1 better	Ridge evidence (E3)
+ist	5	internal	loss	M09	15	-0.001168678877001034	1.3954671161132872e-4	E1 better	Lasso CV min
+ist	5	internal	loss	M10	15	-0.022590997195010024	3.866285679740923e-4	E1 better	Lasso CV 1se
+ist	5	internal	loss	M11	15	3.60422380577749e-6	1.1212311795407248e-4	no difference	Elastic net CV
+ist	5	internal	loss	M13	15	-1.4870985118352475e-4	1.0324336940314574e-4	no difference	E1 lasso
+ist	5	internal	loss	M15	15	-0.021509180148095414	5.193969196896455e-4	E1 better	E2 corrected
+ist	10	external	abs_dev	M01	15	-0.08055556416461508	0.0031860089217905243	E1 better	ML
+ist	10	external	abs_dev	M02	15	-0.025041998639106732	0.0024549334181734445	E1 better	Firth
+ist	10	external	abs_dev	M04	15	-0.022996625218262425	0.002410825984976672	E1 better	Heuristic
+ist	10	external	abs_dev	M05	15	-0.010685688347428	0.0020370315607397245	E1 better	Bootstrap
+ist	10	external	abs_dev	M06	15	-0.01731138754623489	0.0015230123642756754	E1 better	Ridge CV
+ist	10	external	abs_dev	M07	15	-0.006056653298357909	0.0012933114845362467	E1 better	Ridge AIC
+ist	10	external	abs_dev	M08	15	7.659391760312471e-4	8.240562481243896e-4	no difference	Ridge evidence (E3)
+ist	10	external	abs_dev	M09	15	-0.013156230618791164	0.0017295396605402644	E1 better	Lasso CV min
+ist	10	external	abs_dev	M10	15	-0.4092955606988385	0.006206618731798753	E1 better	Lasso CV 1se
+ist	10	external	abs_dev	M11	15	-0.017686031261913097	0.0017693500110975613	E1 better	Elastic net CV
+ist	10	external	abs_dev	M13	15	7.926884166106381e-4	0.0011935506715518018	no difference	E1 lasso
+ist	10	external	abs_dev	M15	15	-0.018052703712410027	0.002125447074647874	E1 better	E2 corrected
+ist	10	external	loss	M00	15	-0.12356990908186842	3.339181496098444e-4	E1 better	Intercept only
+ist	10	external	loss	M01	15	-0.012913126960748287	3.628262504218499e-4	E1 better	ML
+ist	10	external	loss	M02	15	-0.003763120996466175	1.402115399196951e-4	E1 better	Firth
+ist	10	external	loss	M04	15	-0.008037967135825021	2.9569838489040167e-4	E1 better	Heuristic
+ist	10	external	loss	M05	15	-0.006852816638581985	2.754230995386093e-4	E1 better	Bootstrap
+ist	10	external	loss	M06	15	-8.993461548734872e-5	5.309023797524537e-5	no difference	Ridge CV
+ist	10	external	loss	M07	15	-0.0010281026946889998	7.334720478080924e-5	E1 better	Ridge AIC
+ist	10	external	loss	M08	15	-2.321307166439377e-4	3.191117275832124e-5	E1 better	Ridge evidence (E3)
+ist	10	external	loss	M09	15	2.1835420443150068e-4	1.4635992327557441e-4	no difference	Lasso CV min
+ist	10	external	loss	M10	15	-0.01519551861724995	3.4284514250941257e-4	E1 better	Lasso CV 1se
+ist	10	external	loss	M11	15	6.121144042254898e-4	1.236511851204717e-4	E1 worse	Elastic net CV
+ist	10	external	loss	M13	15	5.147546652717133e-4	9.35370416441001e-5	E1 worse	E1 lasso
+ist	10	external	loss	M15	15	-0.006995972896705715	2.711390126579207e-4	E1 better	E2 corrected
+ist	10	internal	abs_dev	M01	15	-0.12201215538634745	0.0033221358673188217	E1 better	ML
+ist	10	internal	abs_dev	M02	15	-0.03996929080735026	0.0029094190169475444	E1 better	Firth
+ist	10	internal	abs_dev	M04	15	-0.034150053101867056	0.0026401323773236874	E1 better	Heuristic
+ist	10	internal	abs_dev	M05	15	-0.012590729135305338	0.001841894914882778	E1 better	Bootstrap
+ist	10	internal	abs_dev	M06	15	-0.028306287808689816	0.0014896215543249694	E1 better	Ridge CV
+ist	10	internal	abs_dev	M07	15	-0.010930219448955794	0.001384575026202124	E1 better	Ridge AIC
+ist	10	internal	abs_dev	M08	15	-0.001811288572376911	8.739489812479742e-4	E1 better	Ridge evidence (E3)
+ist	10	internal	abs_dev	M09	15	-0.020672441482372537	0.0015515524382296642	E1 better	Lasso CV min
+ist	10	internal	abs_dev	M10	15	-0.45140509237971993	0.00576997774218691	E1 better	Lasso CV 1se
+ist	10	internal	abs_dev	M11	15	-0.02722866291935005	0.0016210268944122882	E1 better	Elastic net CV
+ist	10	internal	abs_dev	M13	15	-6.52345718582041e-4	0.0013321130194590028	no difference	E1 lasso
+ist	10	internal	abs_dev	M15	15	-0.02528580234593763	0.0017679492645951602	E1 better	E2 corrected
+ist	10	internal	loss	M00	15	-0.1198266710252722	1.0842893895685418e-4	E1 better	Intercept only
+ist	10	internal	loss	M01	15	-0.012317766787024377	1.8951059884067181e-4	E1 better	ML
+ist	10	internal	loss	M02	15	-0.0034717739897227305	8.671549355336347e-5	E1 better	Firth
+ist	10	internal	loss	M04	15	-0.00835784815641803	1.445146859022202e-4	E1 better	Heuristic
+ist	10	internal	loss	M05	15	-0.007515045475367962	1.3189878105550868e-4	E1 better	Bootstrap
+ist	10	internal	loss	M06	15	-2.5674346155382595e-4	2.862123706700611e-5	E1 better	Ridge CV
+ist	10	internal	loss	M07	15	-7.550859771284821e-4	5.080127293913483e-5	E1 better	Ridge AIC
+ist	10	internal	loss	M08	15	-1.38208164924963e-4	1.9514607697742743e-5	E1 better	Ridge evidence (E3)
+ist	10	internal	loss	M09	15	-5.6351119556182794e-5	7.822111222069031e-5	no difference	Lasso CV min
+ist	10	internal	loss	M10	15	-0.01653301553548006	2.392588720660669e-4	E1 better	Lasso CV 1se
+ist	10	internal	loss	M11	15	3.099993237038564e-4	6.23620998149046e-5	E1 worse	Elastic net CV
+ist	10	internal	loss	M13	15	5.097036451332498e-4	4.6965458799037534e-5	E1 worse	E1 lasso
+ist	10	internal	loss	M15	15	-0.0077613577409102645	1.300493591222231e-4	E1 better	E2 corrected
+ist	20	external	abs_dev	M01	15	-0.03933540198837344	0.0018764486234778659	E1 better	ML
+ist	20	external	abs_dev	M02	15	-0.011421107933934162	0.0011930773283095708	E1 better	Firth
+ist	20	external	abs_dev	M04	15	-0.017905581163306972	0.001409651215969338	E1 better	Heuristic
+ist	20	external	abs_dev	M05	15	-0.012372647353182435	0.0012927480507984076	E1 better	Bootstrap
+ist	20	external	abs_dev	M06	15	-0.00286260868614569	7.951361634493586e-4	E1 better	Ridge CV
+ist	20	external	abs_dev	M07	15	-0.00626039471912312	9.891121456508162e-4	E1 better	Ridge AIC
+ist	20	external	abs_dev	M08	15	1.876315219649622e-4	4.437795306222774e-4	no difference	Ridge evidence (E3)
+ist	20	external	abs_dev	M09	15	-0.0064571991550427576	0.0011345113746339852	E1 better	Lasso CV min
+ist	20	external	abs_dev	M10	15	-0.24634925190187118	0.003682885235150806	E1 better	Lasso CV 1se
+ist	20	external	abs_dev	M11	15	-0.007255984167369682	0.001159006023182118	E1 better	Elastic net CV
+ist	20	external	abs_dev	M13	15	-0.0013293652468129046	6.031509191723652e-4	E1 better	E1 lasso
+ist	20	external	abs_dev	M15	15	-0.015649805409758362	0.0013650721423958114	E1 better	E2 corrected
+ist	20	external	loss	M00	15	-0.1300063214178167	2.471991332302027e-4	E1 better	Intercept only
+ist	20	external	loss	M01	15	-0.00625873601272304	2.3811236372146564e-4	E1 better	ML
+ist	20	external	loss	M02	15	-8.620910200843929e-4	7.220271499726541e-5	E1 better	Firth
+ist	20	external	loss	M04	15	-0.004671820804197426	2.1429986981644385e-4	E1 better	Heuristic
+ist	20	external	loss	M05	15	-0.004169285337042466	2.0471414607951458e-4	E1 better	Bootstrap
+ist	20	external	loss	M06	15	1.4541108369325813e-4	2.7552193676028015e-5	E1 worse	Ridge CV
+ist	20	external	loss	M07	15	-8.635509549503976e-4	8.4466095264024e-5	E1 better	Ridge AIC
+ist	20	external	loss	M08	15	-8.394114027140373e-5	1.5645223233344438e-5	E1 better	Ridge evidence (E3)
+ist	20	external	loss	M09	15	3.160727508804403e-4	9.376659307665934e-5	E1 worse	Lasso CV min
+ist	20	external	loss	M10	15	-0.01017259153134349	2.2500523701619187e-4	E1 better	Lasso CV 1se
+ist	20	external	loss	M11	15	4.51093440345722e-4	8.758442435208419e-5	E1 worse	Elastic net CV
+ist	20	external	loss	M13	15	5.437537717695514e-4	4.7981520859871516e-5	E1 worse	E1 lasso
+ist	20	external	loss	M15	15	-0.004393950265233099	2.083982933588214e-4	E1 better	E2 corrected
+ist	20	internal	abs_dev	M01	15	-0.06521209750349057	0.0021790675966349127	E1 better	ML
+ist	20	internal	abs_dev	M02	15	-0.016449249537803187	0.0016081816410378443	E1 better	Firth
+ist	20	internal	abs_dev	M04	15	-0.021824619637070896	0.0015747050227244614	E1 better	Heuristic
+ist	20	internal	abs_dev	M05	15	-0.011935668271816769	0.0010801637071173452	E1 better	Bootstrap
+ist	20	internal	abs_dev	M06	15	-0.010669262173550605	9.281887516879268e-4	E1 better	Ridge CV
+ist	20	internal	abs_dev	M07	15	-0.009665930579175386	0.001074930970741707	E1 better	Ridge AIC
+ist	20	internal	abs_dev	M08	15	-6.19579073880913e-4	4.537649207335973e-4	no difference	Ridge evidence (E3)
+ist	20	internal	abs_dev	M09	15	-0.011713865970173558	0.001001857041110303	E1 better	Lasso CV min
+ist	20	internal	abs_dev	M10	15	-0.30810237951708097	0.00334909316661678	E1 better	Lasso CV 1se
+ist	20	internal	abs_dev	M11	15	-0.01500626242579197	0.001085040005227802	E1 better	Elastic net CV
+ist	20	internal	abs_dev	M13	15	-2.9261992779619706e-4	7.195719351407681e-4	no difference	E1 lasso
+ist	20	internal	abs_dev	M15	15	-0.01829069442881354	0.0012404860572874188	E1 better	E2 corrected
+ist	20	internal	loss	M00	15	-0.12619484937258527	6.780165517158166e-5	E1 better	Intercept only
+ist	20	internal	loss	M01	15	-0.006482538228752344	1.2495712702571298e-4	E1 better	ML
+ist	20	internal	loss	M02	15	-8.751333270110727e-4	3.9355002157530744e-5	E1 better	Firth
+ist	20	internal	loss	M04	15	-0.005302798381039181	1.0924310899243584e-4	E1 better	Heuristic
+ist	20	internal	loss	M05	15	-0.005017657118178071	1.0359443386743224e-4	E1 better	Bootstrap
+ist	20	internal	loss	M06	15	-2.5291225583592783e-5	1.2880811243804033e-5	no difference	Ridge CV
+ist	20	internal	loss	M07	15	-7.961106060880626e-4	5.614166026094566e-5	E1 better	Ridge AIC
+ist	20	internal	loss	M08	15	-4.573779344197842e-5	8.19309031122698e-6	E1 better	Ridge evidence (E3)
+ist	20	internal	loss	M09	15	7.418152752670874e-5	4.605843369721764e-5	no difference	Lasso CV min
+ist	20	internal	loss	M10	15	-0.011493250201207499	1.5597465700655785e-4	E1 better	Lasso CV 1se
+ist	20	internal	loss	M11	15	1.8117655346688524e-4	4.223900026833313e-5	E1 worse	Elastic net CV
+ist	20	internal	loss	M13	15	4.428341605514023e-4	2.303081618841935e-5	E1 worse	E1 lasso
+ist	20	internal	loss	M15	15	-0.005168778511078092	1.0619506473178009e-4	E1 better	E2 corrected
+nwtco	5	external	abs_dev	M01	2	9.324628861337729	4.7666565163761385	no difference	ML
+nwtco	5	external	abs_dev	M04	2	3.826345751977539	2.661005161896881	no difference	Heuristic
+nwtco	5	external	abs_dev	M05	2	9.334319490907092	4.742673362010917	no difference	Bootstrap
+nwtco	5	external	abs_dev	M06	2	3.9670897345284737	2.608429696597905	no difference	Ridge CV
+nwtco	5	external	abs_dev	M07	2	5.7953075798919995	3.2605409511242973	no difference	Ridge AIC
+nwtco	5	external	abs_dev	M08	2	-176.77500868092108	182.58713252407443	no difference	Ridge evidence (E3)
+nwtco	5	external	abs_dev	M09	2	2.1303844460412513	2.097047501241736	no difference	Lasso CV min
+nwtco	5	external	abs_dev	M10	1	-0.5476045166312117	0.23593147023507166	E1 better	Lasso CV 1se
+nwtco	5	external	abs_dev	M11	2	2.1176643954469982	2.0961527286227497	no difference	Elastic net CV
+nwtco	5	external	abs_dev	M13	2	-5.708006994690675e-4	0.022881187984939873	no difference	E1 lasso
+nwtco	5	external	abs_dev	M15	2	-1.8903488866193419	0.7074167263805794	E1 better	E2 corrected
+nwtco	5	external	loss	M00	2	-0.008892705964022255	2.8423484431691376e-4	E1 better	Intercept only
+nwtco	5	external	loss	M01	2	-0.0010409341267459652	2.5275014994621017e-4	E1 better	ML
+nwtco	5	external	loss	M04	2	6.321331643040798e-5	1.1651487731856887e-4	no difference	Heuristic
+nwtco	5	external	loss	M05	2	3.893118056984018e-4	1.266826411753822e-4	E1 worse	Bootstrap
+nwtco	5	external	loss	M06	2	1.3224411652036544e-4	1.044613261154595e-4	no difference	Ridge CV
+nwtco	5	external	loss	M07	2	-4.373363596318639e-5	1.2707439426330906e-4	no difference	Ridge AIC
+nwtco	5	external	loss	M08	2	3.105706173997061e-5	1.030523490856605e-4	no difference	Ridge evidence (E3)
+nwtco	5	external	loss	M09	2	-5.998261201175976e-4	1.5728671490483664e-4	E1 better	Lasso CV min
+nwtco	5	external	loss	M10	2	-0.008800571904509094	3.004906686535853e-4	E1 better	Lasso CV 1se
+nwtco	5	external	loss	M11	2	-4.681075508803287e-4	1.5084917326208558e-4	E1 better	Elastic net CV
+nwtco	5	external	loss	M13	2	-9.275118907101192e-4	1.4716740700298754e-4	E1 better	E1 lasso
+nwtco	5	external	loss	M15	2	-0.004713179330972919	3.753986922621506e-4	E1 better	E2 corrected
+nwtco	5	internal	abs_dev	M01	2	9.924915524318617	5.006107804543238	no difference	ML
+nwtco	5	internal	abs_dev	M04	2	3.848665335528435	2.6512790173424685	no difference	Heuristic
+nwtco	5	internal	abs_dev	M05	2	9.873943348470192	4.980100546715161	no difference	Bootstrap
+nwtco	5	internal	abs_dev	M06	2	4.0029803272638365	2.6094916599081475	no difference	Ridge CV
+nwtco	5	internal	abs_dev	M07	2	6.21238636731086	3.4911894435458315	no difference	Ridge AIC
+nwtco	5	internal	abs_dev	M08	2	-182.55281852580788	188.7673128230017	no difference	Ridge evidence (E3)
+nwtco	5	internal	abs_dev	M09	2	2.546929458212162	2.488075328212233	no difference	Lasso CV min
+nwtco	5	internal	abs_dev	M10	1	-0.790899694867518	0.28580735802193047	E1 better	Lasso CV 1se
+nwtco	5	internal	abs_dev	M11	2	2.5269943087749978	2.487118484024985	no difference	Elastic net CV
+nwtco	5	internal	abs_dev	M13	2	0.020341954784456905	0.023479533531814426	no difference	E1 lasso
+nwtco	5	internal	abs_dev	M15	2	-1.9686824962366944	0.672136625221073	E1 better	E2 corrected
+nwtco	5	internal	loss	M00	2	-0.010515841407358582	2.5395067200780175e-4	E1 better	Intercept only
+nwtco	5	internal	loss	M01	2	-2.887229431340646e-4	2.7526076997302847e-4	no difference	ML
+nwtco	5	internal	loss	M04	2	2.47045347391115e-4	1.224667783163651e-4	E1 worse	Heuristic
+nwtco	5	internal	loss	M05	2	5.461548073889511e-4	1.3635371665149824e-4	E1 worse	Bootstrap
+nwtco	5	internal	loss	M06	2	8.842934686025157e-5	1.0993735590568755e-4	no difference	Ridge CV
+nwtco	5	internal	loss	M07	2	7.708433575583012e-5	1.3533566708076058e-4	no difference	Ridge AIC
+nwtco	5	internal	loss	M08	2	2.0958416161836237e-4	1.1064766114351432e-4	no difference	Ridge evidence (E3)
+nwtco	5	internal	loss	M09	2	-6.499941780360287e-4	1.69674729913614e-4	E1 better	Lasso CV min
+nwtco	5	internal	loss	M10	2	-0.010403829975928142	2.693324922906825e-4	E1 better	Lasso CV 1se
+nwtco	5	internal	loss	M11	2	-5.631736446143109e-4	1.6380358822391548e-4	E1 better	Elastic net CV
+nwtco	5	internal	loss	M13	2	-0.001015361349883835	1.511337833921273e-4	E1 better	E1 lasso
+nwtco	5	internal	loss	M15	2	-0.005571920671907225	3.9337031918672857e-4	E1 better	E2 corrected
+nwtco	10	external	abs_dev	M01	2	-0.006216651439360704	0.013415338366642278	no difference	ML
+nwtco	10	external	abs_dev	M04	2	-0.001039849132846229	0.005258122745181258	no difference	Heuristic
+nwtco	10	external	abs_dev	M05	2	0.018721669108004088	0.006812243668635986	E1 worse	Bootstrap
+nwtco	10	external	abs_dev	M06	2	0.00601156669988039	0.007637536885938315	no difference	Ridge CV
+nwtco	10	external	abs_dev	M07	2	0.005354725860508546	0.006633122133219864	no difference	Ridge AIC
+nwtco	10	external	abs_dev	M08	2	0.006299751589464123	0.00465179020690873	no difference	Ridge evidence (E3)
+nwtco	10	external	abs_dev	M09	2	0.015757046544042242	0.009175328881763313	no difference	Lasso CV min
+nwtco	10	external	abs_dev	M10	2	-2.7171594757167465	0.7735978892290388	E1 better	Lasso CV 1se
+nwtco	10	external	abs_dev	M11	2	0.01791757447550123	0.008963542986636843	no difference	Elastic net CV
+nwtco	10	external	abs_dev	M13	2	0.009612686949787438	0.005723551114914078	no difference	E1 lasso
+nwtco	10	external	abs_dev	M15	2	-0.6224902194449822	0.21568844401082427	E1 better	E2 corrected
+nwtco	10	external	loss	M00	2	-0.01154558083857652	1.8617914931442418e-4	E1 better	Intercept only
+nwtco	10	external	loss	M01	2	-9.618792651840949e-5	8.846451805860746e-5	no difference	ML
+nwtco	10	external	loss	M04	2	2.704891655561166e-4	3.199968763989303e-5	E1 worse	Heuristic
+nwtco	10	external	loss	M05	2	3.6226042455891335e-4	3.8484857723287726e-5	E1 worse	Bootstrap
+nwtco	10	external	loss	M06	2	1.3710400721503533e-4	4.250431860024204e-5	E1 worse	Ridge CV
+nwtco	10	external	loss	M07	2	9.907287262644361e-6	3.54228766850385e-5	no difference	Ridge AIC
+nwtco	10	external	loss	M08	2	7.22515415144527e-6	2.943175902320696e-5	no difference	Ridge evidence (E3)
+nwtco	10	external	loss	M09	2	-3.216944473736674e-4	8.666179919131163e-5	E1 better	Lasso CV min
+nwtco	10	external	loss	M10	2	-0.011432746119603314	1.950201049816701e-4	E1 better	Lasso CV 1se
+nwtco	10	external	loss	M11	2	-1.3001284886972228e-4	7.468078187353076e-5	no difference	Elastic net CV
+nwtco	10	external	loss	M13	2	-4.6635060873512517e-4	5.600027223327955e-5	E1 better	E1 lasso
+nwtco	10	external	loss	M15	2	-4.42392518385414e-4	1.6236402143151682e-4	E1 better	E2 corrected
+nwtco	10	internal	abs_dev	M01	2	0.026296353539314747	0.015687489856071428	no difference	ML
+nwtco	10	internal	abs_dev	M04	2	0.001454364046685254	0.006046584267050435	no difference	Heuristic
+nwtco	10	internal	abs_dev	M05	2	0.022337778737568613	0.007602649874992394	E1 worse	Bootstrap
+nwtco	10	internal	abs_dev	M06	2	-0.0034360748078642285	0.00832764303204495	no difference	Ridge CV
+nwtco	10	internal	abs_dev	M07	2	0.007336402560808003	0.0072914859560696986	no difference	Ridge AIC
+nwtco	10	internal	abs_dev	M08	2	0.007730557345348266	0.005322555896170485	no difference	Ridge evidence (E3)
+nwtco	10	internal	abs_dev	M09	2	0.02523003740743271	0.010951583487486751	E1 worse	Lasso CV min
+nwtco	10	internal	abs_dev	M10	2	-2.4525756270440233	0.7603289101718702	E1 better	Lasso CV 1se
+nwtco	10	internal	abs_dev	M11	2	0.02279660748139828	0.010490700501721448	E1 worse	Elastic net CV
+nwtco	10	internal	abs_dev	M13	2	0.016427580221737202	0.006181832750835922	E1 worse	E1 lasso
+nwtco	10	internal	abs_dev	M15	2	-0.6555257615498884	0.20762011898455734	E1 better	E2 corrected
+nwtco	10	internal	loss	M00	2	-0.013163348414827906	1.4932923954299765e-4	E1 better	Intercept only
+nwtco	10	internal	loss	M01	2	1.4463474525780229e-4	1.0264644521960147e-4	no difference	ML
+nwtco	10	internal	loss	M04	2	2.8559764818408264e-4	3.7249657007817205e-5	E1 worse	Heuristic
+nwtco	10	internal	loss	M05	2	3.7068697237400364e-4	4.516022214263672e-5	E1 worse	Bootstrap
+nwtco	10	internal	loss	M06	2	3.0889109816400645e-5	4.570831214478859e-5	no difference	Ridge CV
+nwtco	10	internal	loss	M07	2	1.3992098555823583e-5	3.9974965676804296e-5	no difference	Ridge AIC
+nwtco	10	internal	loss	M08	2	5.8678514749832185e-5	3.561965721133924e-5	no difference	Ridge evidence (E3)
+nwtco	10	internal	loss	M09	2	-3.8454795294732755e-4	9.53629375851467e-5	E1 better	Lasso CV min
+nwtco	10	internal	loss	M10	2	-0.01305045689314454	0.00016958523728073741	E1 better	Lasso CV 1se
+nwtco	10	internal	loss	M11	2	-2.3175780894574375e-4	8.61492742758353e-5	E1 better	Elastic net CV
+nwtco	10	internal	loss	M13	2	-4.74984628290272e-4	6.757420404331351e-5	E1 better	E1 lasso
+nwtco	10	internal	loss	M15	2	-6.689503704851616e-4	1.894228780054644e-4	E1 better	E2 corrected
+nwtco	20	external	abs_dev	M01	2	-0.03025643154970337	0.004167040605345929	E1 better	ML
+nwtco	20	external	abs_dev	M04	2	-0.0017679328286123101	0.0016447102873223024	no difference	Heuristic
+nwtco	20	external	abs_dev	M05	2	-0.0016771640427198095	0.001879266118697626	no difference	Bootstrap
+nwtco	20	external	abs_dev	M06	2	0.004705411408681006	0.0020006130053407322	E1 worse	Ridge CV
+nwtco	20	external	abs_dev	M07	2	-0.005451714459992209	0.0022174646779362884	E1 better	Ridge AIC
+nwtco	20	external	abs_dev	M08	2	-6.890826891482681e-4	0.0013481246910575547	no difference	Ridge evidence (E3)
+nwtco	20	external	abs_dev	M09	2	-0.005653842445934177	0.0030850655503322907	no difference	Lasso CV min
+nwtco	20	external	abs_dev	M10	2	-3.7025081651969893	0.5543459932687285	E1 better	Lasso CV 1se
+nwtco	20	external	abs_dev	M11	2	-0.0028286237199301118	0.002935329637481566	no difference	Elastic net CV
+nwtco	20	external	abs_dev	M13	2	-0.005775710610501025	0.001611704916279748	E1 better	E1 lasso
+nwtco	20	external	abs_dev	M15	2	-0.0035483896382582734	0.002417163528946723	no difference	E2 corrected
+nwtco	20	external	loss	M00	2	-0.012356573687451678	1.1291577150912346e-4	E1 better	Intercept only
+nwtco	20	external	loss	M01	2	-5.2119663966098784e-5	2.2639400816284322e-5	E1 better	ML
+nwtco	20	external	loss	M04	2	1.9593593756592046e-4	1.1867470379124276e-5	E1 worse	Heuristic
+nwtco	20	external	loss	M05	2	1.9976438383061812e-4	1.2344868718266599e-5	E1 worse	Bootstrap
+nwtco	20	external	loss	M06	2	8.782916447576325e-5	1.0904855035479479e-5	E1 worse	Ridge CV
+nwtco	20	external	loss	M07	2	-3.7656404191877755e-6	1.1087311193151132e-5	no difference	Ridge AIC
+nwtco	20	external	loss	M08	2	-2.2223422855410586e-5	9.03638008567413e-6	E1 better	Ridge evidence (E3)
+nwtco	20	external	loss	M09	2	-5.233365835511256e-5	2.3123923539739565e-5	E1 better	Lasso CV min
+nwtco	20	external	loss	M10	2	-0.012049215932199351	1.389265254865971e-4	E1 better	Lasso CV 1se
+nwtco	20	external	loss	M11	2	-2.0853217806028474e-5	2.1258174998697677e-5	no difference	Elastic net CV
+nwtco	20	external	loss	M13	2	-2.3281195730172897e-4	1.9255758518455634e-5	E1 better	E1 lasso
+nwtco	20	external	loss	M15	2	2.372825307546784e-4	1.650684750550546e-5	E1 worse	E2 corrected
+nwtco	20	internal	abs_dev	M01	2	0.001981208240545883	0.005699809883666701	no difference	ML
+nwtco	20	internal	abs_dev	M04	2	-0.001274019369958487	0.0017910545997249496	no difference	Heuristic
+nwtco	20	internal	abs_dev	M05	2	0.0038625671999008605	0.002109932816162333	no difference	Bootstrap
+nwtco	20	internal	abs_dev	M06	2	0.0037563696707983976	0.0022995135882152838	no difference	Ridge CV
+nwtco	20	internal	abs_dev	M07	2	0.0011289170063086378	0.002510655260214215	no difference	Ridge AIC
+nwtco	20	internal	abs_dev	M08	2	0.002613799556070779	0.0015335513026563542	no difference	Ridge evidence (E3)
+nwtco	20	internal	abs_dev	M09	2	0.00529367292827191	0.0035368029348219875	no difference	Lasso CV min
+nwtco	20	internal	abs_dev	M10	2	-3.4495284372958896	0.558733279940561	E1 better	Lasso CV 1se
+nwtco	20	internal	abs_dev	M11	2	0.005099082096632287	0.0033558895109810786	no difference	Elastic net CV
+nwtco	20	internal	abs_dev	M13	2	0.0064371000717214485	0.0017786271195241463	E1 worse	E1 lasso
+nwtco	20	internal	abs_dev	M15	2	-0.016174971489593376	0.0029743761517272128	E1 better	E2 corrected
+nwtco	20	internal	loss	M00	2	-0.014747661989783072	1.6380031673948896e-4	E1 better	Intercept only
+nwtco	20	internal	loss	M01	2	1.2996331721637982e-4	3.4631312088609785e-5	E1 worse	ML
+nwtco	20	internal	loss	M04	2	2.0304694008334707e-4	1.8332476903209387e-5	E1 worse	Heuristic
+nwtco	20	internal	loss	M05	2	2.248671519061102e-4	1.9014418884303188e-5	E1 worse	Bootstrap
+nwtco	20	internal	loss	M06	2	5.465876570876348e-5	1.6038047175512928e-5	E1 worse	Ridge CV
+nwtco	20	internal	loss	M07	2	2.654462468373225e-5	1.5059733586823544e-5	no difference	Ridge AIC
+nwtco	20	internal	loss	M08	2	2.6567339873967344e-5	1.1959671560280482e-5	E1 worse	Ridge evidence (E3)
+nwtco	20	internal	loss	M09	2	-5.1916232421200676e-6	2.9841004249782598e-5	no difference	Lasso CV min
+nwtco	20	internal	loss	M10	2	-0.014445561947386873	1.984614208963103e-4	E1 better	Lasso CV 1se
+nwtco	20	internal	loss	M11	2	3.168386663524198e-6	2.7616635454145027e-5	no difference	Elastic net CV
+nwtco	20	internal	loss	M13	2	-9.46815275059288e-5	1.9169642284666057e-5	E1 better	E1 lasso
+nwtco	20	internal	loss	M15	2	1.6349778516848266e-4	2.6129115100800995e-5	E1 worse	E2 corrected
+rotterdam_gbsg	5	external	abs_dev	M01	2	1.7952278857475532	1.3054415964804638	no difference	ML
+rotterdam_gbsg	5	external	abs_dev	M04	2	0.691510353324597	0.6196602367252259	no difference	Heuristic
+rotterdam_gbsg	5	external	abs_dev	M05	2	1.9265199283336105	1.2951471799044532	no difference	Bootstrap
+rotterdam_gbsg	5	external	abs_dev	M06	2	1.4948138015268349	1.0908873136812758	no difference	Ridge CV
+rotterdam_gbsg	5	external	abs_dev	M07	2	1.738256794534296	1.200589693124138	no difference	Ridge AIC
+rotterdam_gbsg	5	external	abs_dev	M08	2	1.683102637843338	1.154048199422308	no difference	Ridge evidence (E3)
+rotterdam_gbsg	5	external	abs_dev	M09	2	0.7381884595812556	0.643883977874544	no difference	Lasso CV min
+rotterdam_gbsg	5	external	abs_dev	M10	2	-2.681172718510062	0.6178455154097401	E1 better	Lasso CV 1se
+rotterdam_gbsg	5	external	abs_dev	M11	2	0.7156206967371239	0.6365276838739494	no difference	Elastic net CV
+rotterdam_gbsg	5	external	abs_dev	M13	2	0.1254359126860079	0.06426099165345864	no difference	E1 lasso
+rotterdam_gbsg	5	external	abs_dev	M15	2	-3.353887441949508	1.2430831504010738	E1 better	E2 corrected
+rotterdam_gbsg	5	external	loss	M00	2	-0.026273742703841828	8.859918797560385e-4	E1 better	Intercept only
+rotterdam_gbsg	5	external	loss	M01	2	-0.010339127412570422	9.385775633699156e-4	E1 better	ML
+rotterdam_gbsg	5	external	loss	M04	2	-0.0035921957447724593	5.490255673927109e-4	E1 better	Heuristic
+rotterdam_gbsg	5	external	loss	M05	2	-0.0026862442254991722	5.767849651387702e-4	E1 better	Bootstrap
+rotterdam_gbsg	5	external	loss	M06	2	-2.5532017961992496e-4	2.8279091154120314e-4	no difference	Ridge CV
+rotterdam_gbsg	5	external	loss	M07	2	-0.0010955542246085298	3.8835888330665335e-4	E1 better	Ridge AIC
+rotterdam_gbsg	5	external	loss	M08	2	-2.8815199440427393e-4	2.62498431397733e-4	no difference	Ridge evidence (E3)
+rotterdam_gbsg	5	external	loss	M09	2	-9.284032068337799e-4	6.650805406312712e-4	no difference	Lasso CV min
+rotterdam_gbsg	5	external	loss	M10	2	-0.025772616324189448	9.027278454234011e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	5	external	loss	M11	2	1.415945040827303e-4	5.54512248785984e-4	no difference	Elastic net CV
+rotterdam_gbsg	5	external	loss	M13	2	-0.001351689154055187	6.043120246361357e-4	E1 better	E1 lasso
+rotterdam_gbsg	5	external	loss	M15	2	-0.021474495098765065	0.0017304461385300419	E1 better	E2 corrected
+rotterdam_gbsg	5	internal	abs_dev	M01	2	1.9838765815992923	1.3688863095285162	no difference	ML
+rotterdam_gbsg	5	internal	abs_dev	M04	2	0.8504060856603322	0.7522679622694117	no difference	Heuristic
+rotterdam_gbsg	5	internal	abs_dev	M05	2	2.0944011780954432	1.3580534005733034	no difference	Bootstrap
+rotterdam_gbsg	5	internal	abs_dev	M06	2	1.6283255931176894	1.1671340694149777	no difference	Ridge CV
+rotterdam_gbsg	5	internal	abs_dev	M07	2	1.8825677237333052	1.2688712415742622	no difference	Ridge AIC
+rotterdam_gbsg	5	internal	abs_dev	M08	2	1.8226686259586233	1.225250457760167	no difference	Ridge evidence (E3)
+rotterdam_gbsg	5	internal	abs_dev	M09	2	0.8889245840325317	0.7817495012320698	no difference	Lasso CV min
+rotterdam_gbsg	5	internal	abs_dev	M10	2	-3.2615479975583654	0.586293202126456	E1 better	Lasso CV 1se
+rotterdam_gbsg	5	internal	abs_dev	M11	2	0.8534782777954832	0.7729964029612585	no difference	Elastic net CV
+rotterdam_gbsg	5	internal	abs_dev	M13	2	0.13706224789628288	0.06978470124588369	no difference	E1 lasso
+rotterdam_gbsg	5	internal	abs_dev	M15	2	-3.49397344858798	1.1663874321804164	E1 better	E2 corrected
+rotterdam_gbsg	5	internal	loss	M00	2	-0.026395750428476635	5.148531368802073e-4	E1 better	Intercept only
+rotterdam_gbsg	5	internal	loss	M01	2	-0.006871947998124243	7.424120919927729e-4	E1 better	ML
+rotterdam_gbsg	5	internal	loss	M04	2	-0.003324232864892543	4.2521412094982983e-4	E1 better	Heuristic
+rotterdam_gbsg	5	internal	loss	M05	2	-0.002338665346375387	4.734042809319774e-4	E1 better	Bootstrap
+rotterdam_gbsg	5	internal	loss	M06	2	-3.6575967076603403e-4	2.3703715535842136e-4	no difference	Ridge CV
+rotterdam_gbsg	5	internal	loss	M07	2	-7.169760060546826e-4	3.1192646889786576e-4	E1 better	Ridge AIC
+rotterdam_gbsg	5	internal	loss	M08	2	-1.0882023014822337e-4	2.125475661587525e-4	no difference	Ridge evidence (E3)
+rotterdam_gbsg	5	internal	loss	M09	2	-0.0012954042527654305	4.579250974439638e-4	E1 better	Lasso CV min
+rotterdam_gbsg	5	internal	loss	M10	2	-0.02601183592002701	5.536173837720264e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	5	internal	loss	M11	2	-6.080366986021334e-4	3.919905330615904e-4	no difference	Elastic net CV
+rotterdam_gbsg	5	internal	loss	M13	2	-0.0014382515983315976	4.584881154699258e-4	E1 better	E1 lasso
+rotterdam_gbsg	5	internal	loss	M15	2	-0.021470112070752993	0.0011931791869507508	E1 better	E2 corrected
+rotterdam_gbsg	10	external	abs_dev	M01	2	-0.045210309332346724	0.018713495791592503	E1 better	ML
+rotterdam_gbsg	10	external	abs_dev	M04	2	0.007660891644392496	0.009011090611056002	no difference	Heuristic
+rotterdam_gbsg	10	external	abs_dev	M05	2	0.027218725804691386	0.011254054478887205	E1 worse	Bootstrap
+rotterdam_gbsg	10	external	abs_dev	M06	2	-0.023896476321977323	0.008708817692630844	E1 better	Ridge CV
+rotterdam_gbsg	10	external	abs_dev	M07	2	0.005384609083261036	0.007858051710925828	no difference	Ridge AIC
+rotterdam_gbsg	10	external	abs_dev	M08	2	0.014927498674653837	0.006893096500892646	E1 worse	Ridge evidence (E3)
+rotterdam_gbsg	10	external	abs_dev	M09	2	-0.0044554658497704454	0.010972211650982448	no difference	Lasso CV min
+rotterdam_gbsg	10	external	abs_dev	M10	2	-4.139047737388461	0.793479567720578	E1 better	Lasso CV 1se
+rotterdam_gbsg	10	external	abs_dev	M11	2	-0.017569116873977515	0.010727021632346404	no difference	Elastic net CV
+rotterdam_gbsg	10	external	abs_dev	M13	2	0.022194894186864395	0.009294032122753454	E1 worse	E1 lasso
+rotterdam_gbsg	10	external	abs_dev	M15	2	-0.21931298730940402	0.033731676086954765	E1 better	E2 corrected
+rotterdam_gbsg	10	external	loss	M00	2	-0.03443839785753362	5.971875647785914e-4	E1 better	Intercept only
+rotterdam_gbsg	10	external	loss	M01	2	-0.0032103927711125734	3.5000217215427995e-4	E1 better	ML
+rotterdam_gbsg	10	external	loss	M04	2	-0.0012222406507545374	2.0174004759267915e-4	E1 better	Heuristic
+rotterdam_gbsg	10	external	loss	M05	2	-0.0010792123783178737	2.1053885598938714e-4	E1 better	Bootstrap
+rotterdam_gbsg	10	external	loss	M06	2	-2.4010415016771544e-4	1.1557540693352686e-4	E1 better	Ridge CV
+rotterdam_gbsg	10	external	loss	M07	2	-1.954551875826263e-4	1.1747711382418697e-4	no difference	Ridge AIC
+rotterdam_gbsg	10	external	loss	M08	2	5.729701053463076e-5	8.291065057333512e-5	no difference	Ridge evidence (E3)
+rotterdam_gbsg	10	external	loss	M09	2	-7.680894729330696e-4	3.8784845730705105e-4	no difference	Lasso CV min
+rotterdam_gbsg	10	external	loss	M10	2	-0.03367981215854794	6.518194508857012e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	10	external	loss	M11	2	-5.06165696062088e-4	3.2763289057599875e-4	no difference	Elastic net CV
+rotterdam_gbsg	10	external	loss	M13	2	-2.946191234257206e-4	2.563218616401046e-4	no difference	E1 lasso
+rotterdam_gbsg	10	external	loss	M15	2	-0.0067028483495488594	0.0018073082576588035	E1 better	E2 corrected
+rotterdam_gbsg	10	internal	abs_dev	M01	2	0.019165861770101413	0.02127599859597673	no difference	ML
+rotterdam_gbsg	10	internal	abs_dev	M04	2	0.016085330055585267	0.008262517452177275	no difference	Heuristic
+rotterdam_gbsg	10	internal	abs_dev	M05	2	0.04523868516671115	0.010535631125603264	E1 worse	Bootstrap
+rotterdam_gbsg	10	internal	abs_dev	M06	2	-0.020957048751137845	0.009103241173513769	E1 better	Ridge CV
+rotterdam_gbsg	10	internal	abs_dev	M07	2	0.016936240206020227	0.008485761164208013	no difference	Ridge AIC
+rotterdam_gbsg	10	internal	abs_dev	M08	2	0.023448856561358238	0.007209481085442541	E1 worse	Ridge evidence (E3)
+rotterdam_gbsg	10	internal	abs_dev	M09	2	-0.004774443820760924	0.011641089705226986	no difference	Lasso CV min
+rotterdam_gbsg	10	internal	abs_dev	M10	2	-4.038435985745298	0.7450362741408377	E1 better	Lasso CV 1se
+rotterdam_gbsg	10	internal	abs_dev	M11	2	-0.012836078009052523	0.010939516851493475	no difference	Elastic net CV
+rotterdam_gbsg	10	internal	abs_dev	M13	2	0.041723555852954966	0.009466739496397807	E1 worse	E1 lasso
+rotterdam_gbsg	10	internal	abs_dev	M15	2	-0.26590089821844276	0.041200464408274066	E1 better	E2 corrected
+rotterdam_gbsg	10	internal	loss	M00	2	-0.0324257824589135	4.0941746919048315e-4	E1 better	Intercept only
+rotterdam_gbsg	10	internal	loss	M01	2	-0.0016936408676165218	2.7098343204055815e-4	E1 better	ML
+rotterdam_gbsg	10	internal	loss	M04	2	-0.001002008980498246	1.4727757847921353e-4	E1 better	Heuristic
+rotterdam_gbsg	10	internal	loss	M05	2	-7.381372309649417e-4	1.562659885670533e-4	E1 better	Bootstrap
+rotterdam_gbsg	10	internal	loss	M06	2	-3.556283429114134e-4	1.0147446332805378e-4	E1 better	Ridge CV
+rotterdam_gbsg	10	internal	loss	M07	2	-1.2937059479404807e-4	1.0573647288326982e-4	no difference	Ridge AIC
+rotterdam_gbsg	10	internal	loss	M08	2	7.417714565458727e-5	7.575751014660225e-5	no difference	Ridge evidence (E3)
+rotterdam_gbsg	10	internal	loss	M09	2	-0.001045886434755236	2.4099083027989882e-4	E1 better	Lasso CV min
+rotterdam_gbsg	10	internal	loss	M10	2	-0.03181625184732534	4.605920804853751e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	10	internal	loss	M11	2	-7.820929876916822e-4	2.0878932151349762e-4	E1 better	Elastic net CV
+rotterdam_gbsg	10	internal	loss	M13	2	-1.6549067433806368e-4	1.4890465991479316e-4	no difference	E1 lasso
+rotterdam_gbsg	10	internal	loss	M15	2	-0.006061313995640914	0.0013469011206149878	E1 better	E2 corrected
+rotterdam_gbsg	20	external	abs_dev	M01	1	0.03172088253242255	0.013083024400243906	E1 worse	ML
+rotterdam_gbsg	20	external	abs_dev	M04	1	0.00961483247577258	0.004505430359449631	E1 worse	Heuristic
+rotterdam_gbsg	20	external	abs_dev	M05	1	0.01547486448322969	0.0052752684773824665	E1 worse	Bootstrap
+rotterdam_gbsg	20	external	abs_dev	M06	1	-0.03665338240886518	0.006782565052998993	E1 better	Ridge CV
+rotterdam_gbsg	20	external	abs_dev	M07	1	-0.0031083896487073353	0.0036013302819208363	no difference	Ridge AIC
+rotterdam_gbsg	20	external	abs_dev	M08	1	0.011238371350895974	0.00357276676463054	E1 worse	Ridge evidence (E3)
+rotterdam_gbsg	20	external	abs_dev	M09	1	-0.011139123485312912	0.006484084408865272	no difference	Lasso CV min
+rotterdam_gbsg	20	external	abs_dev	M10	1	-5.253463363708135	0.48056426858364576	E1 better	Lasso CV 1se
+rotterdam_gbsg	20	external	abs_dev	M11	1	-0.020535699108892358	0.006788659470745124	E1 better	Elastic net CV
+rotterdam_gbsg	20	external	abs_dev	M13	1	0.012667633034002826	0.00479900396515298	E1 worse	E1 lasso
+rotterdam_gbsg	20	external	abs_dev	M15	1	-0.01594934338417961	0.0069663653924360806	E1 better	E2 corrected
+rotterdam_gbsg	20	external	loss	M00	1	-0.03964256135904524	5.351869818040957e-4	E1 better	Intercept only
+rotterdam_gbsg	20	external	loss	M01	1	1.6077698327569736e-4	1.9608233460593805e-4	no difference	ML
+rotterdam_gbsg	20	external	loss	M04	1	5.375856530963223e-5	1.366889567435877e-4	no difference	Heuristic
+rotterdam_gbsg	20	external	loss	M05	1	1.1380564976347283e-4	1.3916136869121504e-4	no difference	Bootstrap
+rotterdam_gbsg	20	external	loss	M06	1	-4.234958024081661e-4	8.536198445903042e-5	E1 better	Ridge CV
+rotterdam_gbsg	20	external	loss	M07	1	-6.382312698304051e-5	4.252933743776291e-5	no difference	Ridge AIC
+rotterdam_gbsg	20	external	loss	M08	1	1.0596717018968107e-4	4.168925430989719e-5	E1 worse	Ridge evidence (E3)
+rotterdam_gbsg	20	external	loss	M09	1	-0.0014305077302279841	3.245865531110266e-4	E1 better	Lasso CV min
+rotterdam_gbsg	20	external	loss	M10	1	-0.036156689925017776	7.781674584320345e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	20	external	loss	M11	1	-0.001235686591649071	2.797551579201851e-4	E1 better	Elastic net CV
+rotterdam_gbsg	20	external	loss	M13	1	-6.137929915837072e-4	1.924239114205028e-4	E1 better	E1 lasso
+rotterdam_gbsg	20	external	loss	M15	1	-7.095986171637639e-5	1.3356876586426765e-4	no difference	E2 corrected
+rotterdam_gbsg	20	internal	abs_dev	M01	1	-0.006254037574841822	0.011464930659091007	no difference	ML
+rotterdam_gbsg	20	internal	abs_dev	M04	1	0.004565875552746527	0.003704377269519108	no difference	Heuristic
+rotterdam_gbsg	20	internal	abs_dev	M05	1	0.007801455770478906	0.004450767762139584	no difference	Bootstrap
+rotterdam_gbsg	20	internal	abs_dev	M06	1	-0.020869608861514104	0.006534410517911008	E1 better	Ridge CV
+rotterdam_gbsg	20	internal	abs_dev	M07	1	-0.0013315988485005184	0.003312232033030165	no difference	Ridge AIC
+rotterdam_gbsg	20	internal	abs_dev	M08	1	0.0049186572734909615	0.003340145694845103	no difference	Ridge evidence (E3)
+rotterdam_gbsg	20	internal	abs_dev	M09	1	-0.0017141877675288242	0.005788018954925948	no difference	Lasso CV min
+rotterdam_gbsg	20	internal	abs_dev	M10	1	-4.608110548268025	0.44104898137073706	E1 better	Lasso CV 1se
+rotterdam_gbsg	20	internal	abs_dev	M11	1	-0.007836917734429443	0.005827026177961847	no difference	Elastic net CV
+rotterdam_gbsg	20	internal	abs_dev	M13	1	0.008122452766079804	0.005032863150885438	no difference	E1 lasso
+rotterdam_gbsg	20	internal	abs_dev	M15	1	-0.013570706056477843	0.006496078658190089	E1 better	E2 corrected
+rotterdam_gbsg	20	internal	loss	M00	1	-0.03596941281311564	1.8891989773627712e-4	E1 better	Intercept only
+rotterdam_gbsg	20	internal	loss	M01	1	-9.554331616990633e-4	1.018181076705538e-4	E1 better	ML
+rotterdam_gbsg	20	internal	loss	M04	1	-6.934736412454701e-4	6.25788989141359e-5	E1 better	Heuristic
+rotterdam_gbsg	20	internal	loss	M05	1	-6.64954229087847e-4	6.332531232130142e-5	E1 better	Bootstrap
+rotterdam_gbsg	20	internal	loss	M06	1	-1.0627996201167224e-4	5.062769499719548e-5	E1 better	Ridge CV
+rotterdam_gbsg	20	internal	loss	M07	1	-9.197817256873103e-5	2.7485057524680662e-5	E1 better	Ridge AIC
+rotterdam_gbsg	20	internal	loss	M08	1	-1.1216262050581901e-4	2.9714351312327276e-5	E1 better	Ridge evidence (E3)
+rotterdam_gbsg	20	internal	loss	M09	1	-2.378984453275743e-4	1.1871096373378666e-4	E1 better	Lasso CV min
+rotterdam_gbsg	20	internal	loss	M10	1	-0.032260954436872234	6.990248386120576e-4	E1 better	Lasso CV 1se
+rotterdam_gbsg	20	internal	loss	M11	1	-1.422869709085314e-4	1.0062101743433586e-4	no difference	Elastic net CV
+rotterdam_gbsg	20	internal	loss	M13	1	2.2594296977194807e-5	7.894249893923726e-5	no difference	E1 lasso
+rotterdam_gbsg	20	internal	loss	M15	1	-7.46162700992019e-4	7.606234971551026e-5	E1 better	E2 corrected
+trialbench	5	external	abs_dev	M01	5	-0.2346045783996278	0.007055731880330013	E1 better	ML
+trialbench	5	external	abs_dev	M02	5	-0.10410985062583807	0.006666506765775335	E1 better	Firth
+trialbench	5	external	abs_dev	M04	5	-0.12213620835339548	0.007305686158057441	E1 better	Heuristic
+trialbench	5	external	abs_dev	M05	5	-0.017150145000020753	0.004215777569243737	E1 better	Bootstrap
+trialbench	5	external	abs_dev	M06	5	-0.012304748870705	0.0033694844768288393	E1 better	Ridge CV
+trialbench	5	external	abs_dev	M07	5	-0.06737241757663624	0.006107224339225436	E1 better	Ridge AIC
+trialbench	5	external	abs_dev	M08	5	-0.0015437543882466033	0.0031881846640021173	no difference	Ridge evidence (E3)
+trialbench	5	external	abs_dev	M09	5	-0.016217578847440604	0.0038430478706592886	E1 better	Lasso CV min
+trialbench	5	external	abs_dev	M10	5	-0.407659508619147	0.012063803978643883	E1 better	Lasso CV 1se
+trialbench	5	external	abs_dev	M11	5	-0.02312637371749992	0.004035264527139737	E1 better	Elastic net CV
+trialbench	5	external	abs_dev	M13	5	0.0010144890570156385	0.0036436153086832775	no difference	E1 lasso
+trialbench	5	external	abs_dev	M15	5	-1.1572743053185024	0.47187783420431045	E1 better	E2 corrected
+trialbench	5	external	loss	M00	5	-0.17612073983168822	6.560549313419004e-4	E1 better	Intercept only
+trialbench	5	external	loss	M01	5	-0.03997360838509722	0.0012195102506213033	E1 better	ML
+trialbench	5	external	loss	M02	5	-0.012656816476044778	5.829001810184781e-4	E1 better	Firth
+trialbench	5	external	loss	M04	5	-0.023480748211528575	9.141054181080905e-4	E1 better	Heuristic
+trialbench	5	external	loss	M05	5	-0.013242503073381325	5.924348946911185e-4	E1 better	Bootstrap
+trialbench	5	external	loss	M06	5	-1.9034339748295648e-4	1.3070988296270768e-4	no difference	Ridge CV
+trialbench	5	external	loss	M07	5	-0.008332415111130696	5.529852255750157e-4	E1 better	Ridge AIC
+trialbench	5	external	loss	M08	5	-8.362836678903352e-4	1.388549430624638e-4	E1 better	Ridge evidence (E3)
+trialbench	5	external	loss	M09	5	5.9965925968315e-4	3.2394579185519634e-4	no difference	Lasso CV min
+trialbench	5	external	loss	M10	5	-0.0231708273033888	8.281253385261875e-4	E1 better	Lasso CV 1se
+trialbench	5	external	loss	M11	5	0.001502268892239749	2.681516264219074e-4	E1 worse	Elastic net CV
+trialbench	5	external	loss	M13	5	0.0011906336740865912	2.535382489567926e-4	E1 worse	E1 lasso
+trialbench	5	external	loss	M15	5	-0.03357227014777236	0.0015521495571964822	E1 better	E2 corrected
+trialbench	5	internal	abs_dev	M01	5	-0.22770543489306855	0.007652787886773519	E1 better	ML
+trialbench	5	internal	abs_dev	M02	5	-0.09379184005849364	0.007252184776793099	E1 better	Firth
+trialbench	5	internal	abs_dev	M04	5	-0.11337237509127565	0.00789895258973945	E1 better	Heuristic
+trialbench	5	internal	abs_dev	M05	5	-0.018807027610074745	0.004343739622427547	E1 better	Bootstrap
+trialbench	5	internal	abs_dev	M06	5	-0.022054178762993166	0.003476165009406558	E1 better	Ridge CV
+trialbench	5	internal	abs_dev	M07	5	-0.06070788298666568	0.006685911037371405	E1 better	Ridge AIC
+trialbench	5	internal	abs_dev	M08	5	-0.0010846296180345354	0.0033439354923588426	no difference	Ridge evidence (E3)
+trialbench	5	internal	abs_dev	M09	5	-0.024915066795225684	0.003896294115292919	E1 better	Lasso CV min
+trialbench	5	internal	abs_dev	M10	5	-0.46249168576539434	0.011078474079747925	E1 better	Lasso CV 1se
+trialbench	5	internal	abs_dev	M11	5	-0.035419787044679525	0.004186484510575514	E1 better	Elastic net CV
+trialbench	5	internal	abs_dev	M13	5	0.002041556832169282	0.00380626327313822	no difference	E1 lasso
+trialbench	5	internal	abs_dev	M15	5	-1.299716983717958	0.5593367732630347	E1 better	E2 corrected
+trialbench	5	internal	loss	M00	5	-0.17338473336815757	4.212475863359849e-4	E1 better	Intercept only
+trialbench	5	internal	loss	M01	5	-0.037553299658174076	0.0011990291473987576	E1 better	ML
+trialbench	5	internal	loss	M02	5	-0.011366444391144499	5.078442306512764e-4	E1 better	Firth
+trialbench	5	internal	loss	M04	5	-0.022268764824145422	9.02200745040738e-4	E1 better	Heuristic
+trialbench	5	internal	loss	M05	5	-0.013215562038243436	5.931923424649709e-4	E1 better	Bootstrap
+trialbench	5	internal	loss	M06	5	-3.5677670434640146e-4	1.1261884292930143e-4	E1 better	Ridge CV
+trialbench	5	internal	loss	M07	5	-0.007357492575891935	4.946217040826726e-4	E1 better	Ridge AIC
+trialbench	5	internal	loss	M08	5	-6.064966698158639e-4	1.2386317757377555e-4	E1 better	Ridge evidence (E3)
+trialbench	5	internal	loss	M09	5	5.658535586845926e-4	2.747685237490309e-4	E1 worse	Lasso CV min
+trialbench	5	internal	loss	M10	5	-0.02355214605566774	7.483526257360052e-4	E1 better	Lasso CV 1se
+trialbench	5	internal	loss	M11	5	0.0013724391789727243	2.254272137881275e-4	E1 worse	Elastic net CV
+trialbench	5	internal	loss	M13	5	0.00151883372764622	2.131884557653339e-4	E1 worse	E1 lasso
+trialbench	5	internal	loss	M15	5	-0.034133923151049975	0.0015178876477832388	E1 better	E2 corrected
+trialbench	10	external	abs_dev	M01	5	-0.1098960662439248	0.004648760851637949	E1 better	ML
+trialbench	10	external	abs_dev	M02	5	-0.05543701406517489	0.0037484320399544815	E1 better	Firth
+trialbench	10	external	abs_dev	M04	5	-0.05149028602566847	0.003679727281778534	E1 better	Heuristic
+trialbench	10	external	abs_dev	M05	5	-0.010002964178061	0.0021369885073669686	E1 better	Bootstrap
+trialbench	10	external	abs_dev	M06	5	6.011326120315875e-4	0.0018061955195116312	no difference	Ridge CV
+trialbench	10	external	abs_dev	M07	5	-0.036371334345865126	0.0031799712199886464	E1 better	Ridge AIC
+trialbench	10	external	abs_dev	M08	5	-0.007374231386839203	0.0015327364654842588	E1 better	Ridge evidence (E3)
+trialbench	10	external	abs_dev	M09	5	-0.012165557376344754	0.002297821913435587	E1 better	Lasso CV min
+trialbench	10	external	abs_dev	M10	5	-0.2966716150348086	0.007498313354094855	E1 better	Lasso CV 1se
+trialbench	10	external	abs_dev	M11	5	-0.014997492586404029	0.002395101545209722	E1 better	Elastic net CV
+trialbench	10	external	abs_dev	M13	5	-0.009442044126555325	0.0019877205535614394	E1 better	E1 lasso
+trialbench	10	external	abs_dev	M15	5	-0.020365564594208116	0.0024870638351972793	E1 better	E2 corrected
+trialbench	10	external	loss	M00	5	-0.19263438374948966	4.1716186453952546e-4	E1 better	Intercept only
+trialbench	10	external	loss	M01	5	-0.009731154414395515	4.936561991798472e-4	E1 better	ML
+trialbench	10	external	loss	M02	5	-0.0035139825168109783	1.9083481627231742e-4	E1 better	Firth
+trialbench	10	external	loss	M04	5	-0.005908772835046853	4.143331793710762e-4	E1 better	Heuristic
+trialbench	10	external	loss	M05	5	-0.0038298658429258446	3.4854118008441153e-4	E1 better	Bootstrap
+trialbench	10	external	loss	M06	5	5.832843676936111e-5	6.291567557149872e-5	no difference	Ridge CV
+trialbench	10	external	loss	M07	5	-0.002369202675659719	1.5576920394824414e-4	E1 better	Ridge AIC
+trialbench	10	external	loss	M08	5	-4.097889168881777e-4	5.32780711772963e-5	E1 better	Ridge evidence (E3)
+trialbench	10	external	loss	M09	5	-8.843454347721689e-4	1.529098939484233e-4	E1 better	Lasso CV min
+trialbench	10	external	loss	M10	5	-0.018436199088102078	5.007002802360704e-4	E1 better	Lasso CV 1se
+trialbench	10	external	loss	M11	5	-3.615017306133674e-4	1.291585819152138e-4	E1 better	Elastic net CV
+trialbench	10	external	loss	M13	5	-2.9237352915304036e-4	1.0975385094012832e-4	E1 better	E1 lasso
+trialbench	10	external	loss	M15	5	-0.0042363434519638145	3.59420942734893e-4	E1 better	E2 corrected
+trialbench	10	internal	abs_dev	M01	5	-0.1074484653753036	0.004987462621970878	E1 better	ML
+trialbench	10	internal	abs_dev	M02	5	-0.050042844627282854	0.004292325622294063	E1 better	Firth
+trialbench	10	internal	abs_dev	M04	5	-0.04475719027808588	0.0040758553110692725	E1 better	Heuristic
+trialbench	10	internal	abs_dev	M05	5	-0.009699169791992836	0.0019000711069856637	E1 better	Bootstrap
+trialbench	10	internal	abs_dev	M06	5	-0.012462647889787378	0.0020175042107456564	E1 better	Ridge CV
+trialbench	10	internal	abs_dev	M07	5	-0.03248471095313339	0.003587728375117632	E1 better	Ridge AIC
+trialbench	10	internal	abs_dev	M08	5	-0.004873826571079004	0.0016921051196959996	E1 better	Ridge evidence (E3)
+trialbench	10	internal	abs_dev	M09	5	-0.017990211096789086	0.002241629994755798	E1 better	Lasso CV min
+trialbench	10	internal	abs_dev	M10	5	-0.3611269530273168	0.006714101265190807	E1 better	Lasso CV 1se
+trialbench	10	internal	abs_dev	M11	5	-0.024603104430964515	0.0023588679180755155	E1 better	Elastic net CV
+trialbench	10	internal	abs_dev	M13	5	-0.00628015051663347	0.0021438577709639783	E1 better	E1 lasso
+trialbench	10	internal	abs_dev	M15	5	-0.02384252526351704	0.002205564828864206	E1 better	E2 corrected
+trialbench	10	internal	loss	M00	5	-0.1900760338622028	2.297764911817319e-4	E1 better	Intercept only
+trialbench	10	internal	loss	M01	5	-0.007938970420046244	3.958535950411354e-4	E1 better	ML
+trialbench	10	internal	loss	M02	5	-0.0028502659989349984	1.6842875339236833e-4	E1 better	Firth
+trialbench	10	internal	loss	M04	5	-0.004736978680710546	3.250985828783204e-4	E1 better	Heuristic
+trialbench	10	internal	loss	M05	5	-0.003269804809244751	2.662148963308292e-4	E1 better	Bootstrap
+trialbench	10	internal	loss	M06	5	-1.5819993765733723e-4	5.582797475929232e-5	E1 better	Ridge CV
+trialbench	10	internal	loss	M07	5	-0.0017890722498425124	1.390799124008601e-4	E1 better	Ridge AIC
+trialbench	10	internal	loss	M08	5	-2.1250398155484446e-4	4.5886120311825234e-5	E1 better	Ridge evidence (E3)
+trialbench	10	internal	loss	M09	5	-6.540649761994793e-4	1.3069842895432698e-4	E1 better	Lasso CV min
+trialbench	10	internal	loss	M10	5	-0.018766159712464037	4.6968838086456244e-4	E1 better	Lasso CV 1se
+trialbench	10	internal	loss	M11	5	-2.692251401096191e-4	1.1093028578944511e-4	E1 better	Elastic net CV
+trialbench	10	internal	loss	M13	5	2.943010321499092e-5	8.881784432336363e-5	no difference	E1 lasso
+trialbench	10	internal	loss	M15	5	-0.0036502137542803272	2.745723989696287e-4	E1 better	E2 corrected
+trialbench	20	external	abs_dev	M01	5	-0.03912614880661565	0.002277852858501337	E1 better	ML
+trialbench	20	external	abs_dev	M02	5	-0.02033721979633665	0.0018175941183615706	E1 better	Firth
+trialbench	20	external	abs_dev	M04	5	-0.015506672801604303	0.0016937179528321062	E1 better	Heuristic
+trialbench	20	external	abs_dev	M05	5	-0.0029356611112425768	9.539540702221234e-4	E1 better	Bootstrap
+trialbench	20	external	abs_dev	M06	5	-0.01954663253764728	0.002557677155619894	E1 better	Ridge CV
+trialbench	20	external	abs_dev	M07	5	-0.013697991679310257	0.001599234309853281	E1 better	Ridge AIC
+trialbench	20	external	abs_dev	M08	5	-0.004155309310947831	7.490844208096709e-4	E1 better	Ridge evidence (E3)
+trialbench	20	external	abs_dev	M09	5	-0.004078857425711085	0.00141911038001849	E1 better	Lasso CV min
+trialbench	20	external	abs_dev	M10	5	-0.18992676081912313	0.005357909107499033	E1 better	Lasso CV 1se
+trialbench	20	external	abs_dev	M11	5	-0.0031683408213836516	0.0013390057204025817	E1 better	Elastic net CV
+trialbench	20	external	abs_dev	M13	5	-0.003782360057751218	0.0010016822127787129	E1 better	E1 lasso
+trialbench	20	external	abs_dev	M15	5	-0.009268509924268137	0.0014070316514798258	E1 better	E2 corrected
+trialbench	20	external	loss	M00	5	-0.20180403729971988	2.750791233832578e-4	E1 better	Intercept only
+trialbench	20	external	loss	M01	5	-0.002177538779926683	1.6862113851900888e-4	E1 better	ML
+trialbench	20	external	loss	M02	5	-0.001004220042523543	7.019278986443304e-5	E1 better	Firth
+trialbench	20	external	loss	M04	5	-0.0011781829816793269	1.4886527413413754e-4	E1 better	Heuristic
+trialbench	20	external	loss	M05	5	-6.308432748289429e-4	1.3498448253878513e-4	E1 better	Bootstrap
+trialbench	20	external	loss	M06	5	-9.496074695446086e-4	6.39561083298209e-5	E1 better	Ridge CV
+trialbench	20	external	loss	M07	5	-7.108051497135801e-4	5.701656196155728e-5	E1 better	Ridge AIC
+trialbench	20	external	loss	M08	5	-1.7001917407608204e-4	2.2006614380360462e-5	E1 better	Ridge evidence (E3)
+trialbench	20	external	loss	M09	5	-6.694056322225475e-4	6.745631766238202e-5	E1 better	Lasso CV min
+trialbench	20	external	loss	M10	5	-0.014143261228863075	3.105863372466365e-4	E1 better	Lasso CV 1se
+trialbench	20	external	loss	M11	5	-3.9959359080516787e-4	5.3321948617524335e-5	E1 better	Elastic net CV
+trialbench	20	external	loss	M13	5	-3.5889271085650813e-4	4.692382814347836e-5	E1 better	E1 lasso
+trialbench	20	external	loss	M15	5	-9.182409362991266e-4	1.4454520368806375e-4	E1 better	E2 corrected
+trialbench	20	internal	abs_dev	M01	5	-0.03670239423593741	0.0032188681740408323	E1 better	ML
+trialbench	20	internal	abs_dev	M02	5	-0.014898161031920312	0.0026226171031127573	E1 better	Firth
+trialbench	20	internal	abs_dev	M04	5	-0.011458042248224403	0.00225551911525648	E1 better	Heuristic
+trialbench	20	internal	abs_dev	M05	5	-0.003936028363279804	8.857637589941573e-4	E1 better	Bootstrap
+trialbench	20	internal	abs_dev	M06	5	-0.06451460558153806	0.0023534759238150373	E1 better	Ridge CV
+trialbench	20	internal	abs_dev	M07	5	-0.010032048354997398	0.0021306848770459327	E1 better	Ridge AIC
+trialbench	20	internal	abs_dev	M08	5	-0.002740928768592925	9.052933525058452e-4	E1 better	Ridge evidence (E3)
+trialbench	20	internal	abs_dev	M09	5	-0.007535204110446499	0.0014132719868816654	E1 better	Lasso CV min
+trialbench	20	internal	abs_dev	M10	5	-0.26031278203490416	0.004558309671226386	E1 better	Lasso CV 1se
+trialbench	20	internal	abs_dev	M11	5	-0.009327113026479048	0.001270733167903144	E1 better	Elastic net CV
+trialbench	20	internal	abs_dev	M13	5	-0.0023597349149000286	0.001228067223159312	no difference	E1 lasso
+trialbench	20	internal	abs_dev	M15	5	-0.007112303260504565	0.0016637533009657836	E1 better	E2 corrected
+trialbench	20	internal	loss	M00	5	-0.19928569807545743	1.3156183391354646e-4	E1 better	Intercept only
+trialbench	20	internal	loss	M01	5	-0.0015355701610258094	1.2162635147734882e-4	E1 better	ML
+trialbench	20	internal	loss	M02	5	-6.749067557939825e-4	6.639109582803971e-5	E1 better	Firth
+trialbench	20	internal	loss	M04	5	-8.30715696600088e-4	1.0067602856787494e-4	E1 better	Heuristic
+trialbench	20	internal	loss	M05	5	-5.562706634324236e-4	8.709481191374118e-5	E1 better	Bootstrap
+trialbench	20	internal	loss	M06	5	-0.0014232252225410624	5.1718819241464925e-5	E1 better	Ridge CV
+trialbench	20	internal	loss	M07	5	-4.3610854666489883e-4	5.0939135987354286e-5	E1 better	Ridge AIC
+trialbench	20	internal	loss	M08	5	-7.699588191537943e-5	1.855124710557772e-5	E1 better	Ridge evidence (E3)
+trialbench	20	internal	loss	M09	5	-5.150669344790408e-4	5.572426416552091e-5	E1 better	Lasso CV min
+trialbench	20	internal	loss	M10	5	-0.01428211663621049	3.0198858140803044e-4	E1 better	Lasso CV 1se
+trialbench	20	internal	loss	M11	5	-3.494216554706231e-4	4.5438185489082625e-5	E1 better	Elastic net CV
+trialbench	20	internal	loss	M13	5	-1.895818205666336e-4	3.8370000792279884e-5	E1 better	E1 lasso
+trialbench	20	internal	loss	M15	5	-6.880126595340937e-4	9.358624163723642e-5	E1 better	E2 corrected
+uci_heart	5	external	abs_dev	M01	2	-0.1254227487936323	0.015530803018122036	E1 better	ML
+uci_heart	5	external	abs_dev	M02	2	-0.021033953340353524	0.011827717354849871	no difference	Firth
+uci_heart	5	external	abs_dev	M04	2	-0.0727226394119303	0.01225120761049404	E1 better	Heuristic
+uci_heart	5	external	abs_dev	M05	2	-0.04056176903841459	0.008271734029873624	E1 better	Bootstrap
+uci_heart	5	external	abs_dev	M06	2	-0.0738029492310743	0.009775331571471781	E1 better	Ridge CV
+uci_heart	5	external	abs_dev	M07	2	-0.035806955134350754	0.006132465315937414	E1 better	Ridge AIC
+uci_heart	5	external	abs_dev	M08	2	-0.0021160279571065897	0.0049702824988424555	no difference	Ridge evidence (E3)
+uci_heart	5	external	abs_dev	M09	2	-0.018526396858504303	0.00880774762818907	E1 better	Lasso CV min
+uci_heart	5	external	abs_dev	M10	2	-0.6113065247553761	0.028278372445017484	E1 better	Lasso CV 1se
+uci_heart	5	external	abs_dev	M11	2	-0.038245498264713636	0.008091342791185759	E1 better	Elastic net CV
+uci_heart	5	external	abs_dev	M13	2	0.010816159785908396	0.0065191754577275714	no difference	E1 lasso
+uci_heart	5	external	abs_dev	M15	2	-1.9715197931587498	0.3922096400468528	E1 better	E2 corrected
+uci_heart	5	external	loss	M00	2	-0.2583992723279025	0.003233551903076422	E1 better	Intercept only
+uci_heart	5	external	loss	M01	2	-0.07090711190093321	0.008725103486535945	E1 better	ML
+uci_heart	5	external	loss	M02	2	-0.02215807973268317	0.002378509600577312	E1 better	Firth
+uci_heart	5	external	loss	M04	2	-0.053162395922955144	0.007119510431502074	E1 better	Heuristic
+uci_heart	5	external	loss	M05	2	-0.03425149355609008	0.004719804563809732	E1 better	Bootstrap
+uci_heart	5	external	loss	M06	2	9.602347774318892e-4	8.192425377759908e-4	no difference	Ridge CV
+uci_heart	5	external	loss	M07	2	-0.010693030062068183	0.0018079468474996433	E1 better	Ridge AIC
+uci_heart	5	external	loss	M08	2	-0.0038057988088588054	6.546596824322438e-4	E1 better	Ridge evidence (E3)
+uci_heart	5	external	loss	M09	2	-0.010909629744593814	0.0018257248578053796	E1 better	Lasso CV min
+uci_heart	5	external	loss	M10	2	-0.06985647596430701	0.003366777715124635	E1 better	Lasso CV 1se
+uci_heart	5	external	loss	M11	2	-0.004691025524808403	0.0013341665996609783	E1 better	Elastic net CV
+uci_heart	5	external	loss	M13	2	-0.009685007277310292	0.0013060936064984551	E1 better	E1 lasso
+uci_heart	5	external	loss	M15	2	-0.11098625000710874	0.007485512542039715	E1 better	E2 corrected
+uci_heart	5	internal	abs_dev	M01	2	-0.14254241330325942	0.01766333176274636	E1 better	ML
+uci_heart	5	internal	abs_dev	M02	2	-0.02835631629417648	0.013069827766690282	E1 better	Firth
+uci_heart	5	internal	abs_dev	M04	2	-0.07454614182438016	0.013286748177885992	E1 better	Heuristic
+uci_heart	5	internal	abs_dev	M05	2	-0.03367447057954292	0.007133937326129664	E1 better	Bootstrap
+uci_heart	5	internal	abs_dev	M06	2	-0.08527129208793255	0.00958008868919504	E1 better	Ridge CV
+uci_heart	5	internal	abs_dev	M07	2	-0.039939771714483256	0.006261418469598558	E1 better	Ridge AIC
+uci_heart	5	internal	abs_dev	M08	2	-0.007453867127036488	0.004960097563776753	no difference	Ridge evidence (E3)
+uci_heart	5	internal	abs_dev	M09	2	-0.022404689126727252	0.007260658398240074	E1 better	Lasso CV min
+uci_heart	5	internal	abs_dev	M10	2	-0.5761021739681702	0.02989129579536011	E1 better	Lasso CV 1se
+uci_heart	5	internal	abs_dev	M11	2	-0.04436689460250193	0.007609564626323458	E1 better	Elastic net CV
+uci_heart	5	internal	abs_dev	M13	2	0.0016782924879702064	0.006764380422141609	no difference	E1 lasso
+uci_heart	5	internal	abs_dev	M15	2	-2.110038169656713	0.3952410738829534	E1 better	E2 corrected
+uci_heart	5	internal	loss	M00	2	-0.2265591928782769	0.0015013278623624633	E1 better	Intercept only
+uci_heart	5	internal	loss	M01	2	-0.049907553239508774	0.003666755038074631	E1 better	ML
+uci_heart	5	internal	loss	M02	2	-0.017073973455631677	0.0012829252792468306	E1 better	Firth
+uci_heart	5	internal	loss	M04	2	-0.034649937040509074	0.0028379233769618797	E1 better	Heuristic
+uci_heart	5	internal	loss	M05	2	-0.021172279538830007	0.0017493747542256953	E1 better	Bootstrap
+uci_heart	5	internal	loss	M06	2	1.8401284987856737e-4	5.875754576091266e-4	no difference	Ridge CV
+uci_heart	5	internal	loss	M07	2	-0.008592660738893646	0.00136663610769484	E1 better	Ridge AIC
+uci_heart	5	internal	loss	M08	2	-0.002902422351321079	3.9605032388501766e-4	E1 better	Ridge evidence (E3)
+uci_heart	5	internal	loss	M09	2	-0.007009912413129621	9.54222716222464e-4	E1 better	Lasso CV min
+uci_heart	5	internal	loss	M10	2	-0.04717359625095467	0.0024690449289085036	E1 better	Lasso CV 1se
+uci_heart	5	internal	loss	M11	2	-0.0026620821831235377	7.288408227952253e-4	E1 better	Elastic net CV
+uci_heart	5	internal	loss	M13	2	-0.006666838684357617	6.785623586769775e-4	E1 better	E1 lasso
+uci_heart	5	internal	loss	M15	2	-0.09494421239842123	0.005672520714568297	E1 better	E2 corrected

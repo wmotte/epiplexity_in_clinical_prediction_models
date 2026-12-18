@@ -1,0 +1,45 @@
+Package: epiplexr
+Type: Package
+Title: Epiplexity-Guided Shrinkage and Selection for Clinical Prediction Models
+Version: 0.0.0.9000
+Authors@R: 
+    person("Willem M.", "Otte", , "w.m.otte@umcutrecht.nl", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-1511-6834"))
+Description: Prequential (predictive minimum description length) estimators of
+    epiplexity for logistic and Cox regression, used to tune penalties, to
+    estimate effective degrees of freedom and uniform shrinkage factors, and to
+    rank predictor blocks. Classical comparators (heuristic and bootstrap
+    shrinkage, ridge, lasso, elastic net, Firth, principal components) and
+    validation metrics (calibration slope, calibration-in-the-large, Brier
+    score, concordance) are included so that every method can be evaluated on
+    the same footing.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Depends: R (>= 4.1)
+Imports:
+    dplyr,
+    ggplot2,
+    glmnet,
+    mgcv,
+    purrr,
+    rlang,
+    stats,
+    survival,
+    tibble,
+    withr
+Suggests:
+    brglm2,
+    furrr,
+    future,
+    grpreg,
+    logistf,
+    predtools,
+    pROC,
+    prodlim,
+    ragg,
+    riskRegression,
+    rms,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
